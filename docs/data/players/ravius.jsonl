@@ -33,3 +33,4 @@
 {"season":"2042-B","team_id":"owls","matches":14,"points":218,"assists":211,"defeats":69,"kda_avg":12.5925,"kda_pond":9.1363,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2043-A","team_id":"lions","matches":14,"points":210,"assists":223,"defeats":120,"kda_avg":4.6209,"kda_pond":4.5606,"rank_overall":60,"rank_role":13,"bonus":5,"champion":false}
 {"season":"2043-B","team_id":"lions","matches":14,"points":245,"assists":202,"defeats":108,"kda_avg":5.7037,"kda_pond":5.1428,"rank_overall":35,"rank_role":6,"bonus":5,"champion":false}
+{"season":"2044-A","team_id":"lions","matches":17,"points":293,"assists":261,"defeats":149,"kda_avg":5.9106,"kda_pond":5.3419,"rank_overall":29,"rank_role":5,"bonus":5,"champion":false}

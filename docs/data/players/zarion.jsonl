@@ -29,3 +29,4 @@
 {"season":"2041-B","team_id":"wolves","matches":16,"points":180,"assists":191,"defeats":157,"kda_avg":4.2575,"kda_pond":4.281,"rank_overall":73,"rank_role":15,"bonus":1,"champion":false}
 {"season":"2042-A","team_id":"wolves","matches":14,"points":144,"assists":168,"defeats":180,"kda_avg":2.3237,"kda_pond":3.2501,"rank_overall":149,"rank_role":30,"bonus":1,"champion":false}
 {"season":"2043-A","team_id":"gorillas","matches":17,"points":182,"assists":187,"defeats":212,"kda_avg":2.3221,"kda_pond":3.1822,"rank_overall":148,"rank_role":31,"bonus":0,"champion":false}
+{"season":"2044-A","team_id":"komodos","matches":14,"points":149,"assists":155,"defeats":132,"kda_avg":3.2382,"kda_pond":3.7802,"rank_overall":111,"rank_role":19,"bonus":0,"champion":false}
