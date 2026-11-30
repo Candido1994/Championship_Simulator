@@ -35,3 +35,4 @@
 {"season":"2043-A","team_id":"wolverines","matches":16,"points":269,"assists":233,"defeats":132,"kda_avg":7.898,"kda_pond":6.5076,"rank_overall":10,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2043-B","team_id":"wolverines","matches":18,"points":235,"assists":271,"defeats":134,"kda_avg":5.9405,"kda_pond":5.3574,"rank_overall":24,"rank_role":7,"bonus":5,"champion":false}
 {"season":"2044-A","team_id":"wolverines","matches":16,"points":213,"assists":247,"defeats":119,"kda_avg":6.9094,"kda_pond":5.9189,"rank_overall":18,"rank_role":2,"bonus":5,"champion":false}
+{"season":"2044-B","team_id":"wolverines","matches":16,"points":210,"assists":256,"defeats":113,"kda_avg":5.0861,"kda_pond":4.8869,"rank_overall":51,"rank_role":10,"bonus":5,"champion":false}

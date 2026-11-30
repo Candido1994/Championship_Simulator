@@ -32,3 +32,4 @@
 {"season":"2043-A","team_id":"mantis","matches":18,"points":172,"assists":171,"defeats":195,"kda_avg":3.3617,"kda_pond":3.6595,"rank_overall":122,"rank_role":24,"bonus":0,"champion":false}
 {"season":"2043-B","team_id":"mantis","matches":16,"points":139,"assists":166,"defeats":161,"kda_avg":2.8528,"kda_pond":3.4816,"rank_overall":124,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2044-A","team_id":"mantis","matches":25,"points":234,"assists":258,"defeats":228,"kda_avg":4.0437,"kda_pond":4.6258,"rank_overall":58,"rank_role":12,"bonus":0,"champion":true}
+{"season":"2044-B","team_id":"mantis","matches":22,"points":188,"assists":247,"defeats":237,"kda_avg":3.4198,"kda_pond":3.6151,"rank_overall":122,"rank_role":25,"bonus":0,"champion":false}

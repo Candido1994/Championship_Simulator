@@ -29,3 +29,4 @@
 {"season":"2042-A","team_id":"ravens","matches":14,"points":131,"assists":132,"defeats":172,"kda_avg":1.713,"kda_pond":2.8939,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2043-A","team_id":"vipers","matches":14,"points":143,"assists":174,"defeats":176,"kda_avg":2.3198,"kda_pond":3.2182,"rank_overall":145,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2044-A","team_id":"falcons","matches":14,"points":164,"assists":154,"defeats":135,"kda_avg":5.0019,"kda_pond":4.809,"rank_overall":52,"rank_role":10,"bonus":0,"champion":false}
+{"season":"2044-B","team_id":"falcons","matches":14,"points":176,"assists":184,"defeats":98,"kda_avg":5.9036,"kda_pond":5.3199,"rank_overall":31,"rank_role":7,"bonus":0,"champion":false}

@@ -33,3 +33,4 @@
 {"season":"2043-A","team_id":"hawks","matches":20,"points":341,"assists":300,"defeats":164,"kda_avg":6.1966,"kda_pond":6.0151,"rank_overall":17,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2043-B","team_id":"hawks","matches":19,"points":317,"assists":316,"defeats":161,"kda_avg":6.3495,"kda_pond":5.665,"rank_overall":18,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2044-A","team_id":"hawks","matches":14,"points":213,"assists":241,"defeats":96,"kda_avg":11.7997,"kda_pond":8.7744,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2044-B","team_id":"lynxes","matches":14,"points":201,"assists":256,"defeats":113,"kda_avg":7.1107,"kda_pond":6.024,"rank_overall":12,"rank_role":2,"bonus":5,"champion":false}

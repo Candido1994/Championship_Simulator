@@ -31,3 +31,4 @@
 {"season":"2042-B","team_id":"wolverines","matches":16,"points":196,"assists":191,"defeats":183,"kda_avg":3.0688,"kda_pond":3.5109,"rank_overall":120,"rank_role":26,"bonus":1,"champion":false}
 {"season":"2043-A","team_id":"wolverines","matches":16,"points":174,"assists":183,"defeats":232,"kda_avg":1.6053,"kda_pond":2.6646,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2044-A","team_id":"lynxes","matches":14,"points":147,"assists":133,"defeats":146,"kda_avg":4.2205,"kda_pond":4.3532,"rank_overall":77,"rank_role":18,"bonus":0,"champion":false}
+{"season":"2044-B","team_id":"lynxes","matches":14,"points":131,"assists":148,"defeats":162,"kda_avg":3.4978,"kda_pond":3.9165,"rank_overall":107,"rank_role":20,"bonus":0,"champion":false}
