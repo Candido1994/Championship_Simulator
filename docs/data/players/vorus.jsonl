@@ -31,3 +31,4 @@
 {"season":"2043-A","team_id":"falcons","matches":14,"points":170,"assists":142,"defeats":148,"kda_avg":3.4534,"kda_pond":3.8795,"rank_overall":102,"rank_role":21,"bonus":0,"champion":false}
 {"season":"2043-B","team_id":"falcons","matches":14,"points":133,"assists":135,"defeats":186,"kda_avg":1.634,"kda_pond":2.7688,"rank_overall":158,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2044-B","team_id":"komodos","matches":16,"points":192,"assists":200,"defeats":181,"kda_avg":3.0308,"kda_pond":3.5688,"rank_overall":125,"rank_role":27,"bonus":0,"champion":false}
+{"season":"2045-A","team_id":"komodos","matches":14,"points":132,"assists":101,"defeats":157,"kda_avg":2.5488,"kda_pond":3.346,"rank_overall":132,"rank_role":28,"bonus":0,"champion":false}

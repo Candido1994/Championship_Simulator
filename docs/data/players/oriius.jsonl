@@ -30,3 +30,4 @@
 {"season":"2043-A","team_id":"hawks","matches":20,"points":199,"assists":257,"defeats":203,"kda_avg":3.1869,"kda_pond":3.6273,"rank_overall":124,"rank_role":24,"bonus":1,"champion":false}
 {"season":"2043-B","team_id":"hawks","matches":19,"points":180,"assists":189,"defeats":190,"kda_avg":3.3212,"kda_pond":3.7003,"rank_overall":109,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2044-A","team_id":"hawks","matches":14,"points":139,"assists":156,"defeats":170,"kda_avg":2.2626,"kda_pond":3.2111,"rank_overall":146,"rank_role":31,"bonus":0,"champion":false}
+{"season":"2045-A","team_id":"leopards","matches":14,"points":130,"assists":150,"defeats":143,"kda_avg":3.0095,"kda_pond":3.6148,"rank_overall":108,"rank_role":24,"bonus":0,"champion":false}

@@ -36,3 +36,4 @@
 {"season":"2043-B","team_id":"condors","matches":14,"points":192,"assists":207,"defeats":132,"kda_avg":5.9694,"kda_pond":5.2978,"rank_overall":29,"rank_role":4,"bonus":5,"champion":false}
 {"season":"2044-A","team_id":"condors","matches":19,"points":296,"assists":290,"defeats":134,"kda_avg":8.5572,"kda_pond":7.8631,"rank_overall":5,"rank_role":2,"bonus":5,"champion":false}
 {"season":"2044-B","team_id":"condors","matches":16,"points":229,"assists":260,"defeats":92,"kda_avg":11.1743,"kda_pond":8.6251,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2045-A","team_id":"bears","matches":17,"points":193,"assists":276,"defeats":111,"kda_avg":6.8829,"kda_pond":6.0955,"rank_overall":17,"rank_role":5,"bonus":5,"champion":false}
