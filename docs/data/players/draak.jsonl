@@ -29,3 +29,4 @@
 {"season":"2043-B","team_id":"hawks","matches":19,"points":209,"assists":181,"defeats":166,"kda_avg":5.3753,"kda_pond":4.8248,"rank_overall":51,"rank_role":12,"bonus":0,"champion":false}
 {"season":"2044-A","team_id":"hawks","matches":14,"points":159,"assists":167,"defeats":190,"kda_avg":2.1183,"kda_pond":3.1269,"rank_overall":150,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"mustangs","matches":14,"points":158,"assists":126,"defeats":133,"kda_avg":4.5091,"kda_pond":4.4895,"rank_overall":64,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2045-B","team_id":"mustangs","matches":14,"points":121,"assists":173,"defeats":132,"kda_avg":3.1275,"kda_pond":3.7534,"rank_overall":110,"rank_role":25,"bonus":0,"champion":false}
