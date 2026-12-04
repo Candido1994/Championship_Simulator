@@ -34,3 +34,4 @@
 {"season":"2043-B","team_id":"bears","matches":14,"points":144,"assists":121,"defeats":160,"kda_avg":1.8463,"kda_pond":2.8926,"rank_overall":156,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2044-B","team_id":"stallions","matches":14,"points":137,"assists":165,"defeats":179,"kda_avg":1.9016,"kda_pond":2.9854,"rank_overall":157,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2045-B","team_id":"wolves","matches":14,"points":152,"assists":153,"defeats":175,"kda_avg":2.6094,"kda_pond":3.4512,"rank_overall":136,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2046-A","team_id":"wolves","matches":14,"points":165,"assists":144,"defeats":160,"kda_avg":2.9741,"kda_pond":3.6174,"rank_overall":116,"rank_role":27,"bonus":0,"champion":false}

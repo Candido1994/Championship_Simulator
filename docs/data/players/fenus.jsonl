@@ -32,3 +32,4 @@
 {"season":"2044-A","team_id":"mustangs","matches":14,"points":169,"assists":146,"defeats":170,"kda_avg":2.0684,"kda_pond":3.0978,"rank_overall":152,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"falcons","matches":14,"points":146,"assists":101,"defeats":155,"kda_avg":4.9805,"kda_pond":4.7645,"rank_overall":49,"rank_role":11,"bonus":0,"champion":false}
 {"season":"2045-B","team_id":"falcons","matches":14,"points":123,"assists":148,"defeats":160,"kda_avg":4.3053,"kda_pond":4.4404,"rank_overall":73,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2046-A","team_id":"falcons","matches":14,"points":157,"assists":135,"defeats":151,"kda_avg":2.8379,"kda_pond":3.5379,"rank_overall":122,"rank_role":24,"bonus":0,"champion":false}

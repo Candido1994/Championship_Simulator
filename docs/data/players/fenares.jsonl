@@ -36,3 +36,4 @@
 {"season":"2044-A","team_id":"bears","matches":14,"points":168,"assists":144,"defeats":134,"kda_avg":5.517,"kda_pond":5.1095,"rank_overall":39,"rank_role":10,"bonus":0,"champion":false}
 {"season":"2044-B","team_id":"bears","matches":14,"points":129,"assists":145,"defeats":166,"kda_avg":2.2452,"kda_pond":3.1858,"rank_overall":152,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2045-B","team_id":"hyenas","matches":23,"points":250,"assists":271,"defeats":190,"kda_avg":5.3805,"kda_pond":5.0564,"rank_overall":46,"rank_role":9,"bonus":0,"champion":false}
+{"season":"2046-A","team_id":"hyenas","matches":14,"points":117,"assists":142,"defeats":150,"kda_avg":3.7029,"kda_pond":4.0425,"rank_overall":84,"rank_role":18,"bonus":0,"champion":false}

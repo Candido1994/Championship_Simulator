@@ -37,3 +37,4 @@
 {"season":"2044-B","team_id":"gorillas","matches":14,"points":177,"assists":156,"defeats":131,"kda_avg":7.8789,"kda_pond":6.4721,"rank_overall":8,"rank_role":3,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"gorillas","matches":14,"points":152,"assists":146,"defeats":117,"kda_avg":4.7206,"kda_pond":4.6129,"rank_overall":57,"rank_role":15,"bonus":1,"champion":false}
 {"season":"2045-B","team_id":"gorillas","matches":28,"points":311,"assists":372,"defeats":272,"kda_avg":4.7585,"kda_pond":4.9506,"rank_overall":50,"rank_role":9,"bonus":1,"champion":true}
+{"season":"2046-A","team_id":"gorillas","matches":14,"points":175,"assists":189,"defeats":135,"kda_avg":3.4856,"kda_pond":3.9157,"rank_overall":93,"rank_role":15,"bonus":1,"champion":false}

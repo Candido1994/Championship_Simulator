@@ -33,3 +33,4 @@
 {"season":"2043-A","team_id":"scorpions","matches":14,"points":147,"assists":142,"defeats":200,"kda_avg":1.9292,"kda_pond":2.9904,"rank_overall":154,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2044-A","team_id":"barracudas","matches":19,"points":203,"assists":174,"defeats":214,"kda_avg":2.3342,"kda_pond":3.0691,"rank_overall":154,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"tigers","matches":14,"points":164,"assists":155,"defeats":173,"kda_avg":2.5604,"kda_pond":3.3528,"rank_overall":130,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2046-A","team_id":"barracudas","matches":25,"points":274,"assists":314,"defeats":255,"kda_avg":3.9484,"kda_pond":4.0051,"rank_overall":87,"rank_role":18,"bonus":0,"champion":true}

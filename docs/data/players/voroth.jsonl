@@ -34,3 +34,4 @@
 {"season":"2044-A","team_id":"hyenas","matches":14,"points":123,"assists":143,"defeats":93,"kda_avg":5.6025,"kda_pond":5.1593,"rank_overall":35,"rank_role":8,"bonus":0,"champion":false}
 {"season":"2044-B","team_id":"hyenas","matches":16,"points":168,"assists":186,"defeats":179,"kda_avg":3.0354,"kda_pond":3.5523,"rank_overall":127,"rank_role":27,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"hyenas","matches":19,"points":203,"assists":206,"defeats":233,"kda_avg":2.1818,"kda_pond":2.931,"rank_overall":156,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2046-A","team_id":"cobras","matches":24,"points":222,"assists":230,"defeats":276,"kda_avg":2.628,"kda_pond":3.0922,"rank_overall":154,"rank_role":30,"bonus":0,"champion":false}
