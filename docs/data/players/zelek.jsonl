@@ -34,3 +34,4 @@
 {"season":"2044-B","team_id":"ravens","matches":20,"points":212,"assists":178,"defeats":180,"kda_avg":4.5984,"kda_pond":4.4161,"rank_overall":73,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"ravens","matches":16,"points":171,"assists":129,"defeats":187,"kda_avg":2.3204,"kda_pond":3.1492,"rank_overall":146,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2046-A","team_id":"cobras","matches":24,"points":271,"assists":291,"defeats":241,"kda_avg":3.743,"kda_pond":3.8061,"rank_overall":103,"rank_role":20,"bonus":0,"champion":false}
+{"season":"2046-B","team_id":"cobras","matches":14,"points":145,"assists":115,"defeats":166,"kda_avg":2.5437,"kda_pond":3.3365,"rank_overall":139,"rank_role":28,"bonus":0,"champion":false}

@@ -36,3 +36,4 @@
 {"season":"2045-A","team_id":"eagles","matches":21,"points":269,"assists":246,"defeats":247,"kda_avg":3.8412,"kda_pond":3.8719,"rank_overall":90,"rank_role":17,"bonus":1,"champion":false}
 {"season":"2045-B","team_id":"eagles","matches":16,"points":183,"assists":176,"defeats":171,"kda_avg":3.6559,"kda_pond":3.9859,"rank_overall":98,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2046-A","team_id":"eagles","matches":19,"points":219,"assists":200,"defeats":231,"kda_avg":3.2998,"kda_pond":3.9155,"rank_overall":94,"rank_role":21,"bonus":0,"champion":false}
+{"season":"2046-B","team_id":"eagles","matches":24,"points":271,"assists":278,"defeats":212,"kda_avg":4.4378,"kda_pond":4.6517,"rank_overall":53,"rank_role":12,"bonus":0,"champion":false}

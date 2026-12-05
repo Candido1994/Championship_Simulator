@@ -36,3 +36,4 @@
 {"season":"2044-B","team_id":"ravens","matches":20,"points":213,"assists":200,"defeats":153,"kda_avg":4.5134,"kda_pond":4.5802,"rank_overall":62,"rank_role":12,"bonus":0,"champion":false}
 {"season":"2045-A","team_id":"ravens","matches":16,"points":194,"assists":202,"defeats":141,"kda_avg":5.3197,"kda_pond":4.9599,"rank_overall":40,"rank_role":9,"bonus":0,"champion":false}
 {"season":"2045-B","team_id":"ravens","matches":19,"points":173,"assists":184,"defeats":188,"kda_avg":2.567,"kda_pond":3.191,"rank_overall":153,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2046-B","team_id":"buffalos","matches":17,"points":178,"assists":171,"defeats":181,"kda_avg":2.957,"kda_pond":3.5224,"rank_overall":133,"rank_role":26,"bonus":0,"champion":false}

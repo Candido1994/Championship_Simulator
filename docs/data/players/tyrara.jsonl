@@ -38,3 +38,4 @@
 {"season":"2045-A","team_id":"ravens","matches":16,"points":214,"assists":131,"defeats":116,"kda_avg":6.7098,"kda_pond":5.7953,"rank_overall":23,"rank_role":4,"bonus":0,"champion":false}
 {"season":"2045-B","team_id":"ravens","matches":19,"points":268,"assists":223,"defeats":192,"kda_avg":3.6861,"kda_pond":3.9462,"rank_overall":100,"rank_role":16,"bonus":1,"champion":false}
 {"season":"2046-A","team_id":"ravens","matches":14,"points":197,"assists":174,"defeats":151,"kda_avg":4.8263,"kda_pond":4.6978,"rank_overall":52,"rank_role":13,"bonus":1,"champion":false}
+{"season":"2046-B","team_id":"ravens","matches":14,"points":160,"assists":143,"defeats":150,"kda_avg":4.0807,"kda_pond":4.2331,"rank_overall":76,"rank_role":15,"bonus":1,"champion":false}

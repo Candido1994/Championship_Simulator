@@ -34,3 +34,4 @@
 {"season":"2045-A","team_id":"sharks","matches":18,"points":176,"assists":191,"defeats":211,"kda_avg":2.927,"kda_pond":3.5817,"rank_overall":109,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2045-B","team_id":"sharks","matches":17,"points":178,"assists":192,"defeats":147,"kda_avg":5.9203,"kda_pond":5.3758,"rank_overall":38,"rank_role":10,"bonus":0,"champion":false}
 {"season":"2046-A","team_id":"sharks","matches":17,"points":177,"assists":156,"defeats":170,"kda_avg":2.8351,"kda_pond":3.4143,"rank_overall":133,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2046-B","team_id":"sharks","matches":25,"points":294,"assists":289,"defeats":244,"kda_avg":4.72,"kda_pond":4.9132,"rank_overall":43,"rank_role":8,"bonus":0,"champion":true}
