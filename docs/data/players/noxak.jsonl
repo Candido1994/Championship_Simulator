@@ -38,3 +38,4 @@
 {"season":"2045-A","team_id":"scorpions","matches":14,"points":134,"assists":124,"defeats":152,"kda_avg":1.8292,"kda_pond":2.9263,"rank_overall":157,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2046-A","team_id":"ravens","matches":14,"points":89,"assists":128,"defeats":148,"kda_avg":2.3977,"kda_pond":3.2811,"rank_overall":141,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"ravens","matches":14,"points":146,"assists":125,"defeats":161,"kda_avg":3.0653,"kda_pond":3.6408,"rank_overall":120,"rank_role":23,"bonus":0,"champion":false}
+{"season":"2047-A","team_id":"ravens","matches":14,"points":147,"assists":147,"defeats":131,"kda_avg":8.6326,"kda_pond":6.8742,"rank_overall":9,"rank_role":2,"bonus":0,"champion":false}

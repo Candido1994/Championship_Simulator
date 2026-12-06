@@ -36,3 +36,4 @@
 {"season":"2045-B","team_id":"barracudas","matches":19,"points":214,"assists":207,"defeats":157,"kda_avg":5.4937,"kda_pond":5.5054,"rank_overall":35,"rank_role":9,"bonus":1,"champion":false}
 {"season":"2046-A","team_id":"barracudas","matches":25,"points":314,"assists":226,"defeats":248,"kda_avg":3.5808,"kda_pond":3.6984,"rank_overall":111,"rank_role":22,"bonus":1,"champion":true}
 {"season":"2046-B","team_id":"barracudas","matches":18,"points":211,"assists":164,"defeats":191,"kda_avg":3.319,"kda_pond":3.6154,"rank_overall":123,"rank_role":24,"bonus":0,"champion":false}
+{"season":"2047-A","team_id":"barracudas","matches":27,"points":262,"assists":229,"defeats":274,"kda_avg":2.4679,"kda_pond":3.031,"rank_overall":152,"rank_role":29,"bonus":0,"champion":true}
