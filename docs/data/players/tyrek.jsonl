@@ -38,3 +38,4 @@
 {"season":"2046-A","team_id":"owls","matches":14,"points":136,"assists":162,"defeats":159,"kda_avg":3.5393,"kda_pond":3.9471,"rank_overall":90,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"ravens","matches":14,"points":169,"assists":154,"defeats":159,"kda_avg":3.6842,"kda_pond":4.0018,"rank_overall":92,"rank_role":21,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"ravens","matches":14,"points":135,"assists":146,"defeats":103,"kda_avg":4.2874,"kda_pond":4.3395,"rank_overall":71,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"ravens","matches":14,"points":152,"assists":151,"defeats":121,"kda_avg":5.7581,"kda_pond":5.2082,"rank_overall":36,"rank_role":9,"bonus":0,"champion":false}

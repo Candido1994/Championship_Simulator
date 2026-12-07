@@ -37,3 +37,4 @@
 {"season":"2046-A","team_id":"bears","matches":14,"points":154,"assists":141,"defeats":141,"kda_avg":3.8181,"kda_pond":4.1097,"rank_overall":81,"rank_role":16,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"bears","matches":21,"points":210,"assists":268,"defeats":244,"kda_avg":2.6334,"kda_pond":3.1266,"rank_overall":150,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"bears","matches":20,"points":226,"assists":259,"defeats":229,"kda_avg":3.7886,"kda_pond":3.8432,"rank_overall":98,"rank_role":19,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"bears","matches":25,"points":209,"assists":256,"defeats":233,"kda_avg":3.5561,"kda_pond":3.9234,"rank_overall":97,"rank_role":15,"bonus":0,"champion":true}

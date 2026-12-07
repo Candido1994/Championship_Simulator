@@ -39,3 +39,4 @@
 {"season":"2046-A","team_id":"panthers","matches":16,"points":256,"assists":222,"defeats":117,"kda_avg":11.0752,"kda_pond":8.4433,"rank_overall":2,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2046-B","team_id":"panthers","matches":17,"points":283,"assists":258,"defeats":126,"kda_avg":10.719,"kda_pond":8.2861,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2047-A","team_id":"condors","matches":14,"points":196,"assists":209,"defeats":115,"kda_avg":4.6561,"kda_pond":4.5545,"rank_overall":58,"rank_role":12,"bonus":5,"champion":false}
+{"season":"2047-B","team_id":"condors","matches":17,"points":270,"assists":300,"defeats":163,"kda_avg":6.0387,"kda_pond":5.3504,"rank_overall":32,"rank_role":8,"bonus":5,"champion":false}

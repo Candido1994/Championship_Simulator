@@ -36,3 +36,4 @@
 {"season":"2045-A","team_id":"condors","matches":14,"points":139,"assists":157,"defeats":170,"kda_avg":1.839,"kda_pond":2.932,"rank_overall":155,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2046-A","team_id":"tigers","matches":20,"points":180,"assists":251,"defeats":232,"kda_avg":2.2659,"kda_pond":3.031,"rank_overall":155,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"vipers","matches":14,"points":154,"assists":108,"defeats":148,"kda_avg":3.1654,"kda_pond":3.6849,"rank_overall":113,"rank_role":21,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"vipers","matches":14,"points":170,"assists":156,"defeats":160,"kda_avg":4.3746,"kda_pond":4.4012,"rank_overall":64,"rank_role":12,"bonus":0,"champion":false}

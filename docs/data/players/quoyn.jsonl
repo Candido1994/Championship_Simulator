@@ -35,3 +35,4 @@
 {"season":"2046-A","team_id":"crocodiles","matches":14,"points":163,"assists":178,"defeats":119,"kda_avg":6.8019,"kda_pond":5.8502,"rank_overall":24,"rank_role":5,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"crocodiles","matches":14,"points":187,"assists":160,"defeats":142,"kda_avg":5.1779,"kda_pond":4.8731,"rank_overall":45,"rank_role":10,"bonus":1,"champion":false}
 {"season":"2047-A","team_id":"crocodiles","matches":14,"points":128,"assists":131,"defeats":115,"kda_avg":5.011,"kda_pond":4.7615,"rank_overall":52,"rank_role":13,"bonus":1,"champion":false}
+{"season":"2047-B","team_id":"crocodiles","matches":19,"points":243,"assists":208,"defeats":174,"kda_avg":3.5485,"kda_pond":3.8629,"rank_overall":102,"rank_role":17,"bonus":1,"champion":false}

@@ -35,3 +35,4 @@
 {"season":"2045-B","team_id":"stallions","matches":14,"points":154,"assists":154,"defeats":124,"kda_avg":3.8791,"kda_pond":4.1918,"rank_overall":84,"rank_role":21,"bonus":0,"champion":false}
 {"season":"2046-A","team_id":"stallions","matches":18,"points":200,"assists":190,"defeats":230,"kda_avg":2.1661,"kda_pond":2.9224,"rank_overall":158,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"hornets","matches":16,"points":156,"assists":181,"defeats":184,"kda_avg":2.9405,"kda_pond":3.5083,"rank_overall":121,"rank_role":23,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"hornets","matches":14,"points":121,"assists":119,"defeats":165,"kda_avg":1.7623,"kda_pond":2.8773,"rank_overall":155,"rank_role":32,"bonus":0,"champion":false}

@@ -36,3 +36,4 @@
 {"season":"2045-B","team_id":"wolverines","matches":27,"points":304,"assists":230,"defeats":319,"kda_avg":2.9447,"kda_pond":3.1941,"rank_overall":150,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"mantis","matches":14,"points":153,"assists":146,"defeats":164,"kda_avg":3.6635,"kda_pond":3.9897,"rank_overall":95,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"mantis","matches":14,"points":147,"assists":159,"defeats":166,"kda_avg":2.7657,"kda_pond":3.4518,"rank_overall":126,"rank_role":26,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"mantis","matches":14,"points":139,"assists":162,"defeats":161,"kda_avg":3.4427,"kda_pond":3.8575,"rank_overall":104,"rank_role":25,"bonus":0,"champion":false}

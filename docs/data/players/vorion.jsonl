@@ -33,3 +33,4 @@
 {"season":"2045-B","team_id":"tigers","matches":14,"points":109,"assists":128,"defeats":166,"kda_avg":1.4911,"kda_pond":2.7988,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"jaguars","matches":19,"points":226,"assists":250,"defeats":178,"kda_avg":5.2823,"kda_pond":5.3497,"rank_overall":27,"rank_role":7,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"jaguars","matches":16,"points":142,"assists":182,"defeats":165,"kda_avg":3.3061,"kda_pond":3.7901,"rank_overall":100,"rank_role":16,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"jaguars","matches":16,"points":200,"assists":155,"defeats":179,"kda_avg":4.1134,"kda_pond":4.2142,"rank_overall":73,"rank_role":15,"bonus":0,"champion":false}

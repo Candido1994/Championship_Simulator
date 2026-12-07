@@ -38,3 +38,4 @@
 {"season":"2045-B","team_id":"mantis","matches":20,"points":228,"assists":262,"defeats":190,"kda_avg":3.6635,"kda_pond":4.0609,"rank_overall":94,"rank_role":21,"bonus":2,"champion":false}
 {"season":"2046-A","team_id":"mantis","matches":14,"points":153,"assists":141,"defeats":167,"kda_avg":2.2843,"kda_pond":3.215,"rank_overall":146,"rank_role":30,"bonus":1,"champion":false}
 {"season":"2047-A","team_id":"tigers","matches":20,"points":217,"assists":187,"defeats":190,"kda_avg":4.6621,"kda_pond":4.4249,"rank_overall":66,"rank_role":14,"bonus":0,"champion":false}
+{"season":"2047-B","team_id":"tigers","matches":14,"points":163,"assists":147,"defeats":176,"kda_avg":5.4364,"kda_pond":5.0205,"rank_overall":44,"rank_role":9,"bonus":0,"champion":false}
