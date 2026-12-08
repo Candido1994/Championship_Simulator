@@ -39,3 +39,4 @@
 {"season":"2046-B","team_id":"eagles","matches":24,"points":376,"assists":375,"defeats":206,"kda_avg":6.295,"kda_pond":6.207,"rank_overall":15,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2047-A","team_id":"eagles","matches":25,"points":406,"assists":408,"defeats":248,"kda_avg":5.4357,"kda_pond":4.9769,"rank_overall":44,"rank_role":9,"bonus":5,"champion":false}
 {"season":"2047-B","team_id":"eagles","matches":17,"points":299,"assists":294,"defeats":109,"kda_avg":10.9623,"kda_pond":8.6453,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2048-A","team_id":"scorpions","matches":17,"points":252,"assists":265,"defeats":142,"kda_avg":6.5807,"kda_pond":5.7304,"rank_overall":22,"rank_role":5,"bonus":5,"champion":false}

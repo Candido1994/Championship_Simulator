@@ -37,3 +37,4 @@
 {"season":"2046-A","team_id":"jaguars","matches":16,"points":223,"assists":195,"defeats":128,"kda_avg":5.3343,"kda_pond":4.9586,"rank_overall":41,"rank_role":9,"bonus":1,"champion":false}
 {"season":"2046-B","team_id":"jaguars","matches":19,"points":190,"assists":174,"defeats":188,"kda_avg":2.6829,"kda_pond":3.2406,"rank_overall":142,"rank_role":30,"bonus":1,"champion":false}
 {"season":"2047-B","team_id":"stallions","matches":14,"points":159,"assists":108,"defeats":149,"kda_avg":5.5582,"kda_pond":5.0916,"rank_overall":40,"rank_role":9,"bonus":0,"champion":false}
+{"season":"2048-A","team_id":"stallions","matches":17,"points":207,"assists":168,"defeats":192,"kda_avg":3.1809,"kda_pond":3.7381,"rank_overall":112,"rank_role":24,"bonus":0,"champion":false}

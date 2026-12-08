@@ -36,3 +36,4 @@
 {"season":"2046-A","team_id":"stallions","matches":18,"points":182,"assists":204,"defeats":243,"kda_avg":2.514,"kda_pond":3.1231,"rank_overall":152,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"lynxes","matches":20,"points":232,"assists":244,"defeats":183,"kda_avg":6.3928,"kda_pond":5.6416,"rank_overall":21,"rank_role":4,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"lynxes","matches":14,"points":188,"assists":159,"defeats":140,"kda_avg":3.9998,"kda_pond":4.1825,"rank_overall":78,"rank_role":15,"bonus":1,"champion":false}
+{"season":"2048-A","team_id":"lynxes","matches":14,"points":169,"assists":173,"defeats":164,"kda_avg":4.9191,"kda_pond":4.7425,"rank_overall":50,"rank_role":12,"bonus":1,"champion":false}

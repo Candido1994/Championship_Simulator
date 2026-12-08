@@ -35,3 +35,4 @@
 {"season":"2046-A","team_id":"owls","matches":14,"points":143,"assists":129,"defeats":170,"kda_avg":3.2549,"kda_pond":3.7812,"rank_overall":104,"rank_role":17,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"owls","matches":17,"points":177,"assists":144,"defeats":206,"kda_avg":2.5509,"kda_pond":3.2167,"rank_overall":143,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"owls","matches":16,"points":177,"assists":181,"defeats":176,"kda_avg":2.5692,"kda_pond":3.2665,"rank_overall":141,"rank_role":31,"bonus":0,"champion":false}
+{"season":"2048-A","team_id":"wolves","matches":14,"points":153,"assists":143,"defeats":146,"kda_avg":4.1305,"kda_pond":4.2825,"rank_overall":73,"rank_role":19,"bonus":0,"champion":false}

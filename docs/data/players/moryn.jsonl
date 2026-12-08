@@ -36,3 +36,4 @@
 {"season":"2046-A","team_id":"wolverines","matches":14,"points":152,"assists":151,"defeats":166,"kda_avg":4.8843,"kda_pond":4.7316,"rank_overall":50,"rank_role":12,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"wolverines","matches":19,"points":210,"assists":177,"defeats":242,"kda_avg":1.8956,"kda_pond":2.6852,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"condors","matches":17,"points":175,"assists":106,"defeats":146,"kda_avg":4.6941,"kda_pond":4.5095,"rank_overall":59,"rank_role":15,"bonus":0,"champion":false}
+{"season":"2048-A","team_id":"condors","matches":14,"points":114,"assists":152,"defeats":155,"kda_avg":4.3285,"kda_pond":4.3981,"rank_overall":66,"rank_role":14,"bonus":0,"champion":false}

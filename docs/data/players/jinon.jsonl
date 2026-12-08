@@ -40,3 +40,4 @@
 {"season":"2046-A","team_id":"owls","matches":14,"points":120,"assists":195,"defeats":201,"kda_avg":1.8057,"kda_pond":2.9358,"rank_overall":157,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"rhinos","matches":14,"points":154,"assists":156,"defeats":157,"kda_avg":3.0405,"kda_pond":3.6121,"rank_overall":115,"rank_role":21,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"rhinos","matches":23,"points":240,"assists":308,"defeats":225,"kda_avg":4.0671,"kda_pond":4.1485,"rank_overall":80,"rank_role":13,"bonus":0,"champion":false}
+{"season":"2048-A","team_id":"rhinos","matches":14,"points":164,"assists":153,"defeats":134,"kda_avg":4.098,"kda_pond":4.2636,"rank_overall":76,"rank_role":14,"bonus":0,"champion":false}

@@ -37,3 +37,4 @@
 {"season":"2046-A","team_id":"komodos","matches":22,"points":252,"assists":218,"defeats":239,"kda_avg":3.0303,"kda_pond":3.4293,"rank_overall":132,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"komodos","matches":14,"points":167,"assists":167,"defeats":155,"kda_avg":3.0603,"kda_pond":3.6379,"rank_overall":121,"rank_role":23,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"komodos","matches":14,"points":151,"assists":120,"defeats":182,"kda_avg":1.8948,"kda_pond":2.9437,"rank_overall":155,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2048-A","team_id":"ravens","matches":14,"points":134,"assists":109,"defeats":123,"kda_avg":3.1583,"kda_pond":3.7154,"rank_overall":114,"rank_role":25,"bonus":0,"champion":false}
