@@ -39,3 +39,4 @@
 {"season":"2046-A","team_id":"lions","matches":16,"points":143,"assists":160,"defeats":223,"kda_avg":1.9143,"kda_pond":2.8733,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"lynxes","matches":20,"points":207,"assists":197,"defeats":229,"kda_avg":2.4923,"kda_pond":2.9941,"rank_overall":153,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"hornets","matches":16,"points":192,"assists":184,"defeats":138,"kda_avg":3.8634,"kda_pond":4.0861,"rank_overall":90,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"hornets","matches":16,"points":183,"assists":208,"defeats":204,"kda_avg":2.5689,"kda_pond":3.3768,"rank_overall":140,"rank_role":28,"bonus":0,"champion":false}

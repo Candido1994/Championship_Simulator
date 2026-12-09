@@ -38,3 +38,4 @@
 {"season":"2047-A","team_id":"wolves","matches":17,"points":209,"assists":194,"defeats":157,"kda_avg":6.8577,"kda_pond":5.8268,"rank_overall":17,"rank_role":8,"bonus":2,"champion":false}
 {"season":"2047-B","team_id":"wolves","matches":14,"points":185,"assists":181,"defeats":177,"kda_avg":2.3218,"kda_pond":3.2037,"rank_overall":144,"rank_role":28,"bonus":2,"champion":false}
 {"season":"2048-A","team_id":"wolves","matches":14,"points":164,"assists":182,"defeats":152,"kda_avg":3.0456,"kda_pond":3.6497,"rank_overall":123,"rank_role":22,"bonus":1,"champion":false}
+{"season":"2048-B","team_id":"wolves","matches":14,"points":142,"assists":145,"defeats":170,"kda_avg":2.6491,"kda_pond":3.4668,"rank_overall":134,"rank_role":27,"bonus":0,"champion":false}

@@ -42,3 +42,4 @@
 {"season":"2047-A","team_id":"sharks","matches":18,"points":314,"assists":276,"defeats":126,"kda_avg":6.7449,"kda_pond":5.8352,"rank_overall":16,"rank_role":7,"bonus":5,"champion":false}
 {"season":"2047-B","team_id":"sharks","matches":16,"points":283,"assists":224,"defeats":131,"kda_avg":5.6774,"kda_pond":5.1434,"rank_overall":39,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2048-A","team_id":"sharks","matches":26,"points":408,"assists":375,"defeats":187,"kda_avg":6.1463,"kda_pond":5.4529,"rank_overall":30,"rank_role":7,"bonus":5,"champion":true}
+{"season":"2048-B","team_id":"sharks","matches":18,"points":309,"assists":294,"defeats":150,"kda_avg":7.9509,"kda_pond":7.2806,"rank_overall":8,"rank_role":3,"bonus":5,"champion":false}

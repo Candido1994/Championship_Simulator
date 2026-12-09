@@ -40,3 +40,4 @@
 {"season":"2046-B","team_id":"hornets","matches":21,"points":225,"assists":181,"defeats":224,"kda_avg":2.738,"kda_pond":3.1961,"rank_overall":146,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"komodos","matches":17,"points":227,"assists":192,"defeats":134,"kda_avg":5.9456,"kda_pond":5.2985,"rank_overall":34,"rank_role":7,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"komodos","matches":19,"points":220,"assists":212,"defeats":167,"kda_avg":3.9715,"kda_pond":4.0538,"rank_overall":93,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"komodos","matches":14,"points":142,"assists":109,"defeats":170,"kda_avg":1.6606,"kda_pond":2.8901,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}

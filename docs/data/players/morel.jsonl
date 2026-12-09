@@ -38,3 +38,4 @@
 {"season":"2046-B","team_id":"hawks","matches":14,"points":122,"assists":166,"defeats":168,"kda_avg":2.1099,"kda_pond":3.0835,"rank_overall":152,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"mustangs","matches":18,"points":191,"assists":175,"defeats":176,"kda_avg":4.8641,"kda_pond":4.6799,"rank_overall":55,"rank_role":13,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"mustangs","matches":19,"points":196,"assists":221,"defeats":179,"kda_avg":3.887,"kda_pond":4.0127,"rank_overall":96,"rank_role":19,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"mustangs","matches":14,"points":120,"assists":144,"defeats":135,"kda_avg":3.7976,"kda_pond":4.1368,"rank_overall":89,"rank_role":20,"bonus":0,"champion":false}

@@ -41,3 +41,4 @@
 {"season":"2046-A","team_id":"tigers","matches":20,"points":239,"assists":225,"defeats":200,"kda_avg":4.9297,"kda_pond":4.6222,"rank_overall":54,"rank_role":6,"bonus":0,"champion":false}
 {"season":"2046-B","team_id":"tigers","matches":14,"points":159,"assists":122,"defeats":151,"kda_avg":2.3327,"kda_pond":3.2134,"rank_overall":144,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"wolves","matches":14,"points":133,"assists":137,"defeats":203,"kda_avg":1.5058,"kda_pond":2.7277,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"barracudas","matches":16,"points":140,"assists":214,"defeats":161,"kda_avg":4.7316,"kda_pond":4.6315,"rank_overall":65,"rank_role":12,"bonus":0,"champion":false}

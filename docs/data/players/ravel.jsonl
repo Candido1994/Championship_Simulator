@@ -41,3 +41,4 @@
 {"season":"2047-A","team_id":"scorpions","matches":14,"points":144,"assists":166,"defeats":176,"kda_avg":2.5156,"kda_pond":3.3059,"rank_overall":138,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"scorpions","matches":14,"points":134,"assists":117,"defeats":137,"kda_avg":4.0221,"kda_pond":4.1955,"rank_overall":74,"rank_role":11,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"scorpions","matches":17,"points":212,"assists":210,"defeats":189,"kda_avg":6.6631,"kda_pond":5.8208,"rank_overall":18,"rank_role":4,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"scorpions","matches":27,"points":266,"assists":352,"defeats":278,"kda_avg":3.9632,"kda_pond":3.9366,"rank_overall":98,"rank_role":18,"bonus":1,"champion":false}

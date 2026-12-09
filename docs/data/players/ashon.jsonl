@@ -37,3 +37,4 @@
 {"season":"2046-B","team_id":"cobras","matches":14,"points":161,"assists":182,"defeats":223,"kda_avg":1.6351,"kda_pond":2.8065,"rank_overall":158,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"buffalos","matches":20,"points":191,"assists":211,"defeats":221,"kda_avg":5.5542,"kda_pond":5.1838,"rank_overall":37,"rank_role":5,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"buffalos","matches":26,"points":329,"assists":305,"defeats":243,"kda_avg":4.4193,"kda_pond":4.3559,"rank_overall":69,"rank_role":13,"bonus":1,"champion":false}
+{"season":"2048-B","team_id":"buffalos","matches":16,"points":173,"assists":184,"defeats":153,"kda_avg":5.232,"kda_pond":4.9187,"rank_overall":53,"rank_role":10,"bonus":1,"champion":false}

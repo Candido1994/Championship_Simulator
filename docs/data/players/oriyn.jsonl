@@ -35,3 +35,4 @@
 {"season":"2046-B","team_id":"scorpions","matches":14,"points":125,"assists":150,"defeats":160,"kda_avg":2.5082,"kda_pond":3.3158,"rank_overall":140,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"scorpions","matches":14,"points":156,"assists":133,"defeats":173,"kda_avg":2.5131,"kda_pond":3.3044,"rank_overall":139,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"wolves","matches":14,"points":155,"assists":151,"defeats":139,"kda_avg":3.8848,"kda_pond":4.1392,"rank_overall":86,"rank_role":18,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"wolves","matches":14,"points":155,"assists":171,"defeats":160,"kda_avg":3.2924,"kda_pond":3.8421,"rank_overall":109,"rank_role":19,"bonus":0,"champion":false}

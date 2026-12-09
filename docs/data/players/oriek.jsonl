@@ -42,3 +42,4 @@
 {"season":"2047-A","team_id":"lions","matches":16,"points":155,"assists":123,"defeats":199,"kda_avg":3.3107,"kda_pond":3.6873,"rank_overall":112,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"lions","matches":22,"points":252,"assists":256,"defeats":259,"kda_avg":3.7277,"kda_pond":3.7352,"rank_overall":110,"rank_role":23,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"lions","matches":21,"points":204,"assists":248,"defeats":239,"kda_avg":3.3536,"kda_pond":3.8096,"rank_overall":106,"rank_role":23,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"lions","matches":16,"points":131,"assists":148,"defeats":172,"kda_avg":2.7796,"kda_pond":3.4384,"rank_overall":138,"rank_role":28,"bonus":0,"champion":false}

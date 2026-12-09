@@ -38,3 +38,4 @@
 {"season":"2047-A","team_id":"jaguars","matches":16,"points":171,"assists":169,"defeats":156,"kda_avg":4.6465,"kda_pond":4.503,"rank_overall":60,"rank_role":16,"bonus":0,"champion":false}
 {"season":"2047-B","team_id":"jaguars","matches":16,"points":124,"assists":156,"defeats":143,"kda_avg":2.9173,"kda_pond":3.4885,"rank_overall":122,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"jaguars","matches":16,"points":182,"assists":149,"defeats":183,"kda_avg":3.2461,"kda_pond":3.6747,"rank_overall":120,"rank_role":21,"bonus":0,"champion":false}
+{"season":"2048-B","team_id":"jaguars","matches":14,"points":128,"assists":157,"defeats":123,"kda_avg":5.2132,"kda_pond":4.9625,"rank_overall":50,"rank_role":9,"bonus":0,"champion":false}
