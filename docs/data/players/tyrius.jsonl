@@ -44,3 +44,4 @@
 {"season":"2047-B","team_id":"mustangs","matches":18,"points":221,"assists":300,"defeats":126,"kda_avg":7.0691,"kda_pond":6.3218,"rank_overall":14,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2048-A","team_id":"mustangs","matches":19,"points":282,"assists":288,"defeats":117,"kda_avg":10.7692,"kda_pond":8.5307,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2048-B","team_id":"leopards","matches":14,"points":202,"assists":190,"defeats":131,"kda_avg":4.9722,"kda_pond":4.8219,"rank_overall":57,"rank_role":15,"bonus":5,"champion":false}
+{"season":"2049-A","team_id":"leopards","matches":18,"points":255,"assists":290,"defeats":151,"kda_avg":5.7183,"kda_pond":5.2059,"rank_overall":29,"rank_role":8,"bonus":5,"champion":false}

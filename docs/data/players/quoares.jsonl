@@ -37,3 +37,4 @@
 {"season":"2046-B","team_id":"barracudas","matches":18,"points":201,"assists":214,"defeats":204,"kda_avg":3.4944,"kda_pond":3.8796,"rank_overall":100,"rank_role":23,"bonus":0,"champion":false}
 {"season":"2047-A","team_id":"barracudas","matches":27,"points":294,"assists":264,"defeats":326,"kda_avg":2.2429,"kda_pond":2.7094,"rank_overall":160,"rank_role":32,"bonus":0,"champion":true}
 {"season":"2048-A","team_id":"foxes","matches":14,"points":157,"assists":159,"defeats":168,"kda_avg":2.2706,"kda_pond":3.1976,"rank_overall":152,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2049-A","team_id":"lions","matches":19,"points":185,"assists":204,"defeats":159,"kda_avg":4.2684,"kda_pond":4.4276,"rank_overall":58,"rank_role":15,"bonus":0,"champion":false}

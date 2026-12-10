@@ -41,3 +41,4 @@
 {"season":"2047-A","team_id":"lynxes","matches":20,"points":187,"assists":150,"defeats":191,"kda_avg":2.224,"kda_pond":2.9362,"rank_overall":156,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"tigers","matches":14,"points":139,"assists":112,"defeats":98,"kda_avg":4.2345,"kda_pond":4.3432,"rank_overall":70,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2048-B","team_id":"tigers","matches":14,"points":149,"assists":142,"defeats":102,"kda_avg":8.0893,"kda_pond":6.6402,"rank_overall":16,"rank_role":2,"bonus":0,"champion":false}
+{"season":"2049-A","team_id":"tigers","matches":14,"points":161,"assists":138,"defeats":128,"kda_avg":3.7526,"kda_pond":4.0018,"rank_overall":83,"rank_role":21,"bonus":1,"champion":false}

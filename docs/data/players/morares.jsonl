@@ -44,3 +44,4 @@
 {"season":"2047-B","team_id":"vipers","matches":14,"points":192,"assists":252,"defeats":87,"kda_avg":7.452,"kda_pond":6.1963,"rank_overall":15,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2048-A","team_id":"vipers","matches":14,"points":219,"assists":231,"defeats":115,"kda_avg":5.1521,"kda_pond":4.8785,"rank_overall":45,"rank_role":10,"bonus":5,"champion":false}
 {"season":"2048-B","team_id":"vipers","matches":26,"points":438,"assists":432,"defeats":217,"kda_avg":8.2389,"kda_pond":7.6987,"rank_overall":6,"rank_role":2,"bonus":5,"champion":true}
+{"season":"2049-A","team_id":"vipers","matches":19,"points":322,"assists":283,"defeats":166,"kda_avg":4.5362,"kda_pond":4.4641,"rank_overall":56,"rank_role":9,"bonus":5,"champion":false}

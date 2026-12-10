@@ -37,3 +37,4 @@
 {"season":"2047-B","team_id":"stallions","matches":14,"points":181,"assists":137,"defeats":133,"kda_avg":3.679,"kda_pond":3.9954,"rank_overall":91,"rank_role":17,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"stallions","matches":17,"points":153,"assists":163,"defeats":185,"kda_avg":3.4924,"kda_pond":3.7933,"rank_overall":107,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2048-B","team_id":"stallions","matches":14,"points":139,"assists":166,"defeats":132,"kda_avg":6.4442,"kda_pond":5.6806,"rank_overall":26,"rank_role":8,"bonus":0,"champion":false}
+{"season":"2049-A","team_id":"stallions","matches":25,"points":285,"assists":240,"defeats":237,"kda_avg":5.6098,"kda_pond":4.9694,"rank_overall":38,"rank_role":9,"bonus":0,"champion":true}
