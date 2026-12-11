@@ -38,3 +38,4 @@
 {"season":"2047-B","team_id":"crocodiles","matches":19,"points":174,"assists":198,"defeats":183,"kda_avg":3.9113,"kda_pond":3.9542,"rank_overall":95,"rank_role":19,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"crocodiles","matches":14,"points":162,"assists":143,"defeats":147,"kda_avg":2.7401,"kda_pond":3.4715,"rank_overall":137,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2049-A","team_id":"piranhas","matches":14,"points":122,"assists":153,"defeats":146,"kda_avg":3.377,"kda_pond":3.7827,"rank_overall":102,"rank_role":19,"bonus":0,"champion":false}
+{"season":"2049-B","team_id":"piranhas","matches":19,"points":275,"assists":226,"defeats":222,"kda_avg":5.3631,"kda_pond":4.9008,"rank_overall":56,"rank_role":12,"bonus":0,"champion":false}

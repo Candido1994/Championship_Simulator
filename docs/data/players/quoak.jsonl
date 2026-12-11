@@ -40,3 +40,4 @@
 {"season":"2047-B","team_id":"barracudas","matches":25,"points":271,"assists":219,"defeats":211,"kda_avg":4.3608,"kda_pond":4.0944,"rank_overall":85,"rank_role":18,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"barracudas","matches":17,"points":163,"assists":162,"defeats":168,"kda_avg":2.775,"kda_pond":3.3531,"rank_overall":144,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2049-A","team_id":"scorpions","matches":16,"points":146,"assists":169,"defeats":181,"kda_avg":3.7402,"kda_pond":3.9739,"rank_overall":87,"rank_role":13,"bonus":0,"champion":false}
+{"season":"2049-B","team_id":"scorpions","matches":19,"points":174,"assists":186,"defeats":227,"kda_avg":2.2937,"kda_pond":2.9924,"rank_overall":155,"rank_role":32,"bonus":0,"champion":false}

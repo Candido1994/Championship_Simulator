@@ -40,3 +40,4 @@
 {"season":"2047-B","team_id":"sharks","matches":16,"points":132,"assists":178,"defeats":177,"kda_avg":2.918,"kda_pond":3.4631,"rank_overall":123,"rank_role":27,"bonus":0,"champion":false}
 {"season":"2048-A","team_id":"sharks","matches":26,"points":303,"assists":253,"defeats":311,"kda_avg":2.5111,"kda_pond":2.975,"rank_overall":160,"rank_role":32,"bonus":0,"champion":true}
 {"season":"2049-A","team_id":"tigers","matches":14,"points":148,"assists":132,"defeats":151,"kda_avg":2.9794,"kda_pond":3.5507,"rank_overall":115,"rank_role":24,"bonus":0,"champion":false}
+{"season":"2049-B","team_id":"tigers","matches":17,"points":156,"assists":160,"defeats":193,"kda_avg":2.8145,"kda_pond":3.4168,"rank_overall":131,"rank_role":28,"bonus":0,"champion":false}

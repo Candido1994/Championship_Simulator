@@ -37,3 +37,4 @@
 {"season":"2047-B","team_id":"hyenas","matches":14,"points":146,"assists":138,"defeats":165,"kda_avg":2.051,"kda_pond":3.0457,"rank_overall":150,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2048-B","team_id":"leopards","matches":14,"points":124,"assists":185,"defeats":175,"kda_avg":2.7337,"kda_pond":3.5161,"rank_overall":130,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2049-A","team_id":"leopards","matches":18,"points":233,"assists":237,"defeats":186,"kda_avg":6.3051,"kda_pond":5.408,"rank_overall":23,"rank_role":4,"bonus":0,"champion":false}
+{"season":"2049-B","team_id":"leopards","matches":16,"points":200,"assists":183,"defeats":112,"kda_avg":7.6519,"kda_pond":6.4767,"rank_overall":16,"rank_role":3,"bonus":1,"champion":false}
