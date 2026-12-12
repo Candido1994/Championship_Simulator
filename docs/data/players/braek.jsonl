@@ -39,3 +39,4 @@
 {"season":"2048-A","team_id":"scorpions","matches":17,"points":187,"assists":181,"defeats":169,"kda_avg":4.2216,"kda_pond":4.2685,"rank_overall":75,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2048-B","team_id":"scorpions","matches":27,"points":282,"assists":317,"defeats":315,"kda_avg":2.9882,"kda_pond":3.162,"rank_overall":155,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2049-B","team_id":"condors","matches":20,"points":198,"assists":203,"defeats":173,"kda_avg":4.9197,"kda_pond":4.8352,"rank_overall":58,"rank_role":13,"bonus":0,"champion":false}
+{"season":"2050-A","team_id":"condors","matches":27,"points":259,"assists":255,"defeats":307,"kda_avg":2.734,"kda_pond":3.2441,"rank_overall":137,"rank_role":28,"bonus":0,"champion":false}

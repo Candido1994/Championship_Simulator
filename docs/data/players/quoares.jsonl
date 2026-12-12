@@ -39,3 +39,4 @@
 {"season":"2048-A","team_id":"foxes","matches":14,"points":157,"assists":159,"defeats":168,"kda_avg":2.2706,"kda_pond":3.1976,"rank_overall":152,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2049-A","team_id":"lions","matches":19,"points":185,"assists":204,"defeats":159,"kda_avg":4.2684,"kda_pond":4.4276,"rank_overall":58,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2049-B","team_id":"lions","matches":14,"points":133,"assists":166,"defeats":123,"kda_avg":8.0168,"kda_pond":6.598,"rank_overall":14,"rank_role":5,"bonus":0,"champion":false}
+{"season":"2050-A","team_id":"lions","matches":17,"points":183,"assists":215,"defeats":184,"kda_avg":3.9841,"kda_pond":4.0523,"rank_overall":84,"rank_role":16,"bonus":1,"champion":false}

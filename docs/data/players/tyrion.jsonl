@@ -46,3 +46,4 @@
 {"season":"2048-B","team_id":"hyenas","matches":22,"points":339,"assists":360,"defeats":153,"kda_avg":12.3827,"kda_pond":11.742,"rank_overall":1,"rank_role":1,"bonus":4,"champion":false}
 {"season":"2049-A","team_id":"condors","matches":27,"points":396,"assists":379,"defeats":214,"kda_avg":4.8498,"kda_pond":4.5545,"rank_overall":54,"rank_role":13,"bonus":5,"champion":false}
 {"season":"2049-B","team_id":"condors","matches":20,"points":353,"assists":312,"defeats":136,"kda_avg":8.9939,"kda_pond":7.4343,"rank_overall":5,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2050-A","team_id":"condors","matches":27,"points":451,"assists":410,"defeats":201,"kda_avg":7.0589,"kda_pond":6.4098,"rank_overall":9,"rank_role":3,"bonus":5,"champion":false}

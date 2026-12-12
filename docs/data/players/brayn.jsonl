@@ -40,3 +40,4 @@
 {"season":"2048-A","team_id":"lions","matches":21,"points":206,"assists":228,"defeats":253,"kda_avg":3.3507,"kda_pond":4.0578,"rank_overall":92,"rank_role":16,"bonus":0,"champion":false}
 {"season":"2048-B","team_id":"lions","matches":16,"points":171,"assists":179,"defeats":194,"kda_avg":2.6017,"kda_pond":3.3571,"rank_overall":142,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2049-B","team_id":"ravens","matches":14,"points":170,"assists":150,"defeats":135,"kda_avg":5.6382,"kda_pond":5.2105,"rank_overall":42,"rank_role":10,"bonus":0,"champion":false}
+{"season":"2050-A","team_id":"ravens","matches":14,"points":118,"assists":134,"defeats":131,"kda_avg":3.2612,"kda_pond":3.7181,"rank_overall":100,"rank_role":18,"bonus":0,"champion":false}
