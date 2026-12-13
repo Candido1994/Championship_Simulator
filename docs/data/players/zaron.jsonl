@@ -45,3 +45,4 @@
 {"season":"2049-A","team_id":"foxes","matches":17,"points":286,"assists":258,"defeats":139,"kda_avg":7.5401,"kda_pond":6.3904,"rank_overall":11,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2049-B","team_id":"foxes","matches":16,"points":245,"assists":280,"defeats":92,"kda_avg":12.4644,"kda_pond":9.7552,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2050-A","team_id":"wolves","matches":20,"points":293,"assists":263,"defeats":146,"kda_avg":11.1028,"kda_pond":8.7508,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2050-B","team_id":"bears","matches":17,"points":256,"assists":253,"defeats":123,"kda_avg":6.4744,"kda_pond":5.7333,"rank_overall":22,"rank_role":4,"bonus":5,"champion":false}

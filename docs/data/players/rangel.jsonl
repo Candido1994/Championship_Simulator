@@ -42,3 +42,4 @@
 {"season":"2049-A","team_id":"owls","matches":14,"points":151,"assists":135,"defeats":140,"kda_avg":2.4881,"kda_pond":3.2642,"rank_overall":129,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2049-B","team_id":"owls","matches":14,"points":161,"assists":165,"defeats":153,"kda_avg":4.5932,"kda_pond":4.6009,"rank_overall":65,"rank_role":13,"bonus":0,"champion":false}
 {"season":"2050-A","team_id":"owls","matches":14,"points":157,"assists":145,"defeats":176,"kda_avg":2.1283,"kda_pond":3.0572,"rank_overall":148,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2050-B","team_id":"owls","matches":20,"points":215,"assists":189,"defeats":218,"kda_avg":3.3887,"kda_pond":3.9107,"rank_overall":102,"rank_role":20,"bonus":0,"champion":false}

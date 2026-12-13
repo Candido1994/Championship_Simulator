@@ -42,3 +42,4 @@
 {"season":"2049-A","team_id":"falcons","matches":16,"points":170,"assists":146,"defeats":126,"kda_avg":3.431,"kda_pond":3.7801,"rank_overall":103,"rank_role":23,"bonus":0,"champion":false}
 {"season":"2049-B","team_id":"falcons","matches":14,"points":177,"assists":162,"defeats":130,"kda_avg":5.0224,"kda_pond":4.8513,"rank_overall":57,"rank_role":11,"bonus":0,"champion":false}
 {"season":"2050-A","team_id":"falcons","matches":14,"points":161,"assists":135,"defeats":151,"kda_avg":4.2979,"kda_pond":4.3228,"rank_overall":70,"rank_role":13,"bonus":0,"champion":false}
+{"season":"2050-B","team_id":"falcons","matches":14,"points":166,"assists":166,"defeats":131,"kda_avg":8.0098,"kda_pond":6.5627,"rank_overall":8,"rank_role":4,"bonus":0,"champion":false}
