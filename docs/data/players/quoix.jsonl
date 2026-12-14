@@ -48,3 +48,4 @@
 {"season":"2049-B","team_id":"jaguars","matches":16,"points":269,"assists":271,"defeats":108,"kda_avg":8.8153,"kda_pond":7.1653,"rank_overall":10,"rank_role":2,"bonus":5,"champion":false}
 {"season":"2050-A","team_id":"jaguars","matches":16,"points":285,"assists":242,"defeats":120,"kda_avg":6.6099,"kda_pond":5.7076,"rank_overall":17,"rank_role":4,"bonus":5,"champion":false}
 {"season":"2050-B","team_id":"jaguars","matches":14,"points":188,"assists":202,"defeats":81,"kda_avg":12.003,"kda_pond":8.8921,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2051-A","team_id":"hyenas","matches":16,"points":236,"assists":220,"defeats":166,"kda_avg":2.9302,"kda_pond":3.4847,"rank_overall":128,"rank_role":24,"bonus":5,"champion":false}

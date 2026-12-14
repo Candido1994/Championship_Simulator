@@ -43,3 +43,4 @@
 {"season":"2049-A","team_id":"foxes","matches":17,"points":204,"assists":196,"defeats":184,"kda_avg":2.7117,"kda_pond":3.2881,"rank_overall":128,"rank_role":27,"bonus":1,"champion":false}
 {"season":"2049-B","team_id":"foxes","matches":16,"points":165,"assists":149,"defeats":211,"kda_avg":1.6456,"kda_pond":2.7506,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"hyenas","matches":14,"points":157,"assists":128,"defeats":154,"kda_avg":5.4236,"kda_pond":5.0541,"rank_overall":46,"rank_role":10,"bonus":0,"champion":false}
+{"season":"2051-A","team_id":"hyenas","matches":16,"points":177,"assists":164,"defeats":136,"kda_avg":8.3992,"kda_pond":6.785,"rank_overall":8,"rank_role":2,"bonus":0,"champion":false}

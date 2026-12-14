@@ -42,3 +42,4 @@
 {"season":"2049-A","team_id":"wolves","matches":14,"points":130,"assists":113,"defeats":141,"kda_avg":3.0177,"kda_pond":3.5731,"rank_overall":113,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2049-B","team_id":"wolves","matches":14,"points":158,"assists":119,"defeats":199,"kda_avg":1.945,"kda_pond":3.0561,"rank_overall":153,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"jaguars","matches":14,"points":101,"assists":137,"defeats":135,"kda_avg":2.6398,"kda_pond":3.4302,"rank_overall":130,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2051-A","team_id":"jaguars","matches":14,"points":162,"assists":133,"defeats":143,"kda_avg":3.4399,"kda_pond":3.8495,"rank_overall":102,"rank_role":18,"bonus":0,"champion":false}

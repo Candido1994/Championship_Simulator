@@ -44,3 +44,4 @@
 {"season":"2049-B","team_id":"crocodiles","matches":14,"points":160,"assists":177,"defeats":108,"kda_avg":4.2635,"kda_pond":4.4086,"rank_overall":76,"rank_role":15,"bonus":1,"champion":false}
 {"season":"2050-A","team_id":"crocodiles","matches":14,"points":128,"assists":146,"defeats":126,"kda_avg":3.9612,"kda_pond":4.1264,"rank_overall":81,"rank_role":14,"bonus":1,"champion":false}
 {"season":"2050-B","team_id":"crocodiles","matches":14,"points":142,"assists":216,"defeats":159,"kda_avg":2.9661,"kda_pond":3.6206,"rank_overall":121,"rank_role":27,"bonus":1,"champion":false}
+{"season":"2051-A","team_id":"crocodiles","matches":14,"points":161,"assists":141,"defeats":157,"kda_avg":2.3974,"kda_pond":3.2413,"rank_overall":140,"rank_role":28,"bonus":0,"champion":false}
