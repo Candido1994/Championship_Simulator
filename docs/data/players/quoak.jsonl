@@ -43,3 +43,4 @@
 {"season":"2049-B","team_id":"scorpions","matches":19,"points":174,"assists":186,"defeats":227,"kda_avg":2.2937,"kda_pond":2.9924,"rank_overall":155,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"komodos","matches":14,"points":149,"assists":146,"defeats":139,"kda_avg":3.651,"kda_pond":4.0201,"rank_overall":96,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"komodos","matches":14,"points":111,"assists":172,"defeats":132,"kda_avg":6.5671,"kda_pond":5.6737,"rank_overall":23,"rank_role":3,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"komodos","matches":14,"points":124,"assists":189,"defeats":173,"kda_avg":2.2017,"kda_pond":3.123,"rank_overall":148,"rank_role":28,"bonus":1,"champion":false}

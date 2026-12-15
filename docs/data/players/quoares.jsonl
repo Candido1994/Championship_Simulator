@@ -42,3 +42,4 @@
 {"season":"2050-A","team_id":"lions","matches":17,"points":183,"assists":215,"defeats":184,"kda_avg":3.9841,"kda_pond":4.0523,"rank_overall":84,"rank_role":16,"bonus":1,"champion":false}
 {"season":"2050-B","team_id":"lions","matches":19,"points":259,"assists":218,"defeats":177,"kda_avg":4.4902,"kda_pond":4.3999,"rank_overall":78,"rank_role":15,"bonus":1,"champion":false}
 {"season":"2051-A","team_id":"lions","matches":19,"points":241,"assists":190,"defeats":145,"kda_avg":7.1101,"kda_pond":5.9912,"rank_overall":16,"rank_role":6,"bonus":1,"champion":false}
+{"season":"2051-B","team_id":"lions","matches":16,"points":151,"assists":184,"defeats":191,"kda_avg":3.1688,"kda_pond":3.6016,"rank_overall":115,"rank_role":24,"bonus":1,"champion":false}

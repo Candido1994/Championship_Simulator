@@ -41,3 +41,4 @@
 {"season":"2050-A","team_id":"leopards","matches":17,"points":189,"assists":206,"defeats":138,"kda_avg":5.0483,"kda_pond":4.7951,"rank_overall":47,"rank_role":10,"bonus":2,"champion":false}
 {"season":"2050-B","team_id":"leopards","matches":21,"points":243,"assists":256,"defeats":209,"kda_avg":4.8589,"kda_pond":4.6468,"rank_overall":69,"rank_role":17,"bonus":2,"champion":false}
 {"season":"2051-A","team_id":"leopards","matches":16,"points":175,"assists":153,"defeats":157,"kda_avg":2.9574,"kda_pond":3.4764,"rank_overall":129,"rank_role":22,"bonus":1,"champion":false}
+{"season":"2051-B","team_id":"leopards","matches":17,"points":177,"assists":189,"defeats":167,"kda_avg":3.5221,"kda_pond":3.805,"rank_overall":102,"rank_role":19,"bonus":0,"champion":false}

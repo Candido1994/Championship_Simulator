@@ -44,3 +44,4 @@
 {"season":"2050-A","team_id":"cobras","matches":14,"points":116,"assists":199,"defeats":159,"kda_avg":2.8036,"kda_pond":3.4512,"rank_overall":126,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"cobras","matches":14,"points":172,"assists":151,"defeats":159,"kda_avg":5.2728,"kda_pond":4.9661,"rank_overall":51,"rank_role":12,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"cobras","matches":20,"points":210,"assists":214,"defeats":202,"kda_avg":4.7625,"kda_pond":4.9636,"rank_overall":43,"rank_role":5,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"cobras","matches":16,"points":218,"assists":181,"defeats":162,"kda_avg":4.6297,"kda_pond":4.5729,"rank_overall":57,"rank_role":12,"bonus":1,"champion":false}

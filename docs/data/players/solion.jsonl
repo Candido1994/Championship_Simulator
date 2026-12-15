@@ -43,3 +43,4 @@
 {"season":"2049-B","team_id":"vipers","matches":20,"points":214,"assists":236,"defeats":234,"kda_avg":2.7108,"kda_pond":3.242,"rank_overall":143,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"panthers","matches":16,"points":161,"assists":185,"defeats":184,"kda_avg":3.3061,"kda_pond":3.7806,"rank_overall":112,"rank_role":21,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"panthers","matches":14,"points":152,"assists":135,"defeats":136,"kda_avg":6.0169,"kda_pond":5.3528,"rank_overall":32,"rank_role":8,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"panthers","matches":14,"points":112,"assists":174,"defeats":124,"kda_avg":4.4822,"kda_pond":4.4532,"rank_overall":65,"rank_role":14,"bonus":0,"champion":false}

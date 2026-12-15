@@ -48,3 +48,4 @@
 {"season":"2050-A","team_id":"hornets","matches":20,"points":342,"assists":301,"defeats":186,"kda_avg":6.5501,"kda_pond":5.8311,"rank_overall":15,"rank_role":2,"bonus":5,"champion":false}
 {"season":"2050-B","team_id":"hornets","matches":17,"points":262,"assists":277,"defeats":136,"kda_avg":6.8945,"kda_pond":6.0249,"rank_overall":16,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2051-A","team_id":"hornets","matches":26,"points":366,"assists":396,"defeats":202,"kda_avg":7.4077,"kda_pond":7.0908,"rank_overall":5,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2051-B","team_id":"hornets","matches":22,"points":346,"assists":337,"defeats":195,"kda_avg":6.5222,"kda_pond":5.7075,"rank_overall":22,"rank_role":4,"bonus":5,"champion":false}

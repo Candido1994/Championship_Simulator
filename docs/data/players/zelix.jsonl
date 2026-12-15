@@ -47,3 +47,4 @@
 {"season":"2050-A","team_id":"wolverines","matches":14,"points":150,"assists":194,"defeats":144,"kda_avg":2.987,"kda_pond":3.5581,"rank_overall":116,"rank_role":21,"bonus":2,"champion":false}
 {"season":"2050-B","team_id":"wolverines","matches":16,"points":140,"assists":179,"defeats":144,"kda_avg":3.4056,"kda_pond":3.872,"rank_overall":105,"rank_role":22,"bonus":1,"champion":false}
 {"season":"2051-A","team_id":"wolverines","matches":14,"points":168,"assists":127,"defeats":135,"kda_avg":6.1877,"kda_pond":5.4524,"rank_overall":28,"rank_role":9,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"wolverines","matches":23,"points":287,"assists":251,"defeats":232,"kda_avg":3.5478,"kda_pond":4.0365,"rank_overall":86,"rank_role":17,"bonus":0,"champion":false}

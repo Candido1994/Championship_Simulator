@@ -46,3 +46,4 @@
 {"season":"2049-B","team_id":"hyenas","matches":14,"points":137,"assists":157,"defeats":175,"kda_avg":1.9457,"kda_pond":3.0565,"rank_overall":152,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"scorpions","matches":18,"points":215,"assists":183,"defeats":145,"kda_avg":5.4099,"kda_pond":4.9803,"rank_overall":49,"rank_role":10,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"scorpions","matches":16,"points":133,"assists":177,"defeats":209,"kda_avg":2.8716,"kda_pond":3.4251,"rank_overall":130,"rank_role":25,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"scorpions","matches":14,"points":129,"assists":145,"defeats":112,"kda_avg":3.4662,"kda_pond":3.8606,"rank_overall":96,"rank_role":17,"bonus":0,"champion":false}

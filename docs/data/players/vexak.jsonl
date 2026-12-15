@@ -42,3 +42,4 @@
 {"season":"2050-A","team_id":"hawks","matches":14,"points":152,"assists":153,"defeats":164,"kda_avg":2.2141,"kda_pond":3.1073,"rank_overall":145,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"hawks","matches":20,"points":257,"assists":196,"defeats":220,"kda_avg":5.6855,"kda_pond":5.5444,"rank_overall":32,"rank_role":5,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"hawks","matches":20,"points":242,"assists":283,"defeats":167,"kda_avg":7.4261,"kda_pond":6.8048,"rank_overall":7,"rank_role":2,"bonus":1,"champion":false}
+{"season":"2051-B","team_id":"hawks","matches":17,"points":190,"assists":214,"defeats":135,"kda_avg":4.3964,"kda_pond":4.3681,"rank_overall":71,"rank_role":16,"bonus":2,"champion":false}

@@ -43,3 +43,4 @@
 {"season":"2049-B","team_id":"foxes","matches":16,"points":223,"assists":178,"defeats":158,"kda_avg":5.2568,"kda_pond":4.9458,"rank_overall":54,"rank_role":11,"bonus":0,"champion":false}
 {"season":"2050-A","team_id":"foxes","matches":14,"points":156,"assists":108,"defeats":121,"kda_avg":4.591,"kda_pond":4.4938,"rank_overall":62,"rank_role":14,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"foxes","matches":14,"points":145,"assists":159,"defeats":185,"kda_avg":1.9916,"kda_pond":3.0521,"rank_overall":154,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"jaguars","matches":14,"points":152,"assists":159,"defeats":151,"kda_avg":2.3232,"kda_pond":3.1938,"rank_overall":145,"rank_role":30,"bonus":0,"champion":false}

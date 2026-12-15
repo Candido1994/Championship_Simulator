@@ -43,3 +43,4 @@
 {"season":"2050-A","team_id":"condors","matches":27,"points":317,"assists":270,"defeats":294,"kda_avg":2.9192,"kda_pond":3.4125,"rank_overall":129,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"condors","matches":24,"points":246,"assists":217,"defeats":246,"kda_avg":2.8737,"kda_pond":3.2723,"rank_overall":144,"rank_role":27,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"condors","matches":19,"points":212,"assists":172,"defeats":214,"kda_avg":3.9985,"kda_pond":4.0543,"rank_overall":88,"rank_role":16,"bonus":0,"champion":false}
+{"season":"2051-B","team_id":"condors","matches":14,"points":144,"assists":163,"defeats":177,"kda_avg":2.0525,"kda_pond":3.0359,"rank_overall":151,"rank_role":32,"bonus":0,"champion":false}

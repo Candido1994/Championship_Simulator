@@ -43,3 +43,4 @@
 {"season":"2050-A","team_id":"buffalos","matches":16,"points":156,"assists":158,"defeats":148,"kda_avg":5.302,"kda_pond":4.8949,"rank_overall":44,"rank_role":12,"bonus":1,"champion":false}
 {"season":"2050-B","team_id":"buffalos","matches":25,"points":287,"assists":252,"defeats":229,"kda_avg":6.1253,"kda_pond":5.6681,"rank_overall":26,"rank_role":5,"bonus":1,"champion":true}
 {"season":"2051-A","team_id":"buffalos","matches":18,"points":228,"assists":218,"defeats":195,"kda_avg":3.0406,"kda_pond":3.5507,"rank_overall":119,"rank_role":28,"bonus":2,"champion":false}
+{"season":"2051-B","team_id":"buffalos","matches":19,"points":202,"assists":208,"defeats":195,"kda_avg":4.0867,"kda_pond":4.4083,"rank_overall":66,"rank_role":17,"bonus":1,"champion":false}
