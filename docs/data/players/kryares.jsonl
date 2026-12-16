@@ -47,3 +47,4 @@
 {"season":"2050-B","team_id":"tigers","matches":14,"points":149,"assists":165,"defeats":156,"kda_avg":2.4605,"kda_pond":3.3256,"rank_overall":137,"rank_role":28,"bonus":2,"champion":false}
 {"season":"2051-A","team_id":"tigers","matches":25,"points":290,"assists":279,"defeats":243,"kda_avg":4.9469,"kda_pond":4.5923,"rank_overall":57,"rank_role":10,"bonus":1,"champion":true}
 {"season":"2051-B","team_id":"tigers","matches":17,"points":169,"assists":245,"defeats":142,"kda_avg":5.9374,"kda_pond":5.4391,"rank_overall":28,"rank_role":6,"bonus":1,"champion":false}
+{"season":"2052-A","team_id":"tigers","matches":14,"points":195,"assists":162,"defeats":131,"kda_avg":6.5964,"kda_pond":5.6862,"rank_overall":24,"rank_role":7,"bonus":1,"champion":false}

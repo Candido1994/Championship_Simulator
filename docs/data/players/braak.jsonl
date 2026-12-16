@@ -43,3 +43,4 @@
 {"season":"2050-A","team_id":"barracudas","matches":19,"points":249,"assists":165,"defeats":188,"kda_avg":4.7008,"kda_pond":4.4804,"rank_overall":63,"rank_role":17,"bonus":0,"champion":false}
 {"season":"2050-B","team_id":"barracudas","matches":14,"points":139,"assists":171,"defeats":162,"kda_avg":4.0816,"kda_pond":4.2713,"rank_overall":86,"rank_role":19,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"barracudas","matches":21,"points":197,"assists":217,"defeats":246,"kda_avg":2.7201,"kda_pond":3.3493,"rank_overall":136,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2052-A","team_id":"sharks","matches":17,"points":152,"assists":222,"defeats":159,"kda_avg":4.8655,"kda_pond":4.7876,"rank_overall":46,"rank_role":10,"bonus":0,"champion":false}

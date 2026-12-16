@@ -44,3 +44,4 @@
 {"season":"2050-A","team_id":"sharks","matches":25,"points":249,"assists":283,"defeats":287,"kda_avg":3.3473,"kda_pond":3.9906,"rank_overall":87,"rank_role":15,"bonus":0,"champion":true}
 {"season":"2050-B","team_id":"sharks","matches":14,"points":142,"assists":144,"defeats":181,"kda_avg":1.925,"kda_pond":3.0133,"rank_overall":155,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2051-B","team_id":"mustangs","matches":14,"points":170,"assists":155,"defeats":92,"kda_avg":8.3966,"kda_pond":6.7366,"rank_overall":6,"rank_role":1,"bonus":0,"champion":false}
+{"season":"2052-A","team_id":"mustangs","matches":16,"points":191,"assists":143,"defeats":144,"kda_avg":4.6307,"kda_pond":4.506,"rank_overall":62,"rank_role":11,"bonus":1,"champion":false}

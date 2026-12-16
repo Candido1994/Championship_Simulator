@@ -44,3 +44,4 @@
 {"season":"2050-A","team_id":"mantis","matches":22,"points":282,"assists":263,"defeats":210,"kda_avg":5.7283,"kda_pond":5.8023,"rank_overall":16,"rank_role":3,"bonus":1,"champion":false}
 {"season":"2050-B","team_id":"mantis","matches":14,"points":179,"assists":190,"defeats":123,"kda_avg":3.6713,"kda_pond":4.0319,"rank_overall":95,"rank_role":19,"bonus":2,"champion":false}
 {"season":"2051-A","team_id":"mantis","matches":16,"points":176,"assists":159,"defeats":193,"kda_avg":2.1004,"kda_pond":2.9662,"rank_overall":153,"rank_role":31,"bonus":1,"champion":false}
+{"season":"2052-A","team_id":"piranhas","matches":17,"points":216,"assists":178,"defeats":259,"kda_avg":1.8828,"kda_pond":2.7893,"rank_overall":158,"rank_role":31,"bonus":0,"champion":false}

@@ -41,3 +41,4 @@
 {"season":"2050-A","team_id":"jaguars","matches":16,"points":151,"assists":135,"defeats":191,"kda_avg":1.8013,"kda_pond":2.7588,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"piranhas","matches":14,"points":158,"assists":121,"defeats":149,"kda_avg":2.8315,"kda_pond":3.4946,"rank_overall":126,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2051-B","team_id":"piranhas","matches":14,"points":135,"assists":151,"defeats":152,"kda_avg":4.2502,"kda_pond":4.3179,"rank_overall":74,"rank_role":15,"bonus":0,"champion":false}
+{"season":"2052-A","team_id":"piranhas","matches":17,"points":193,"assists":215,"defeats":195,"kda_avg":4.0772,"kda_pond":4.16,"rank_overall":83,"rank_role":16,"bonus":0,"champion":false}
