@@ -44,3 +44,4 @@
 {"season":"2050-B","team_id":"lynxes","matches":16,"points":155,"assists":177,"defeats":179,"kda_avg":2.264,"kda_pond":3.1134,"rank_overall":152,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2051-B","team_id":"owls","matches":14,"points":157,"assists":175,"defeats":163,"kda_avg":2.6893,"kda_pond":3.4074,"rank_overall":130,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"owls","matches":14,"points":178,"assists":135,"defeats":174,"kda_avg":1.9463,"kda_pond":2.9736,"rank_overall":151,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"owls","matches":16,"points":212,"assists":186,"defeats":166,"kda_avg":3.2891,"kda_pond":3.8533,"rank_overall":108,"rank_role":19,"bonus":0,"champion":false}

@@ -45,3 +45,4 @@
 {"season":"2051-A","team_id":"ravens","matches":14,"points":130,"assists":117,"defeats":139,"kda_avg":2.8709,"kda_pond":3.5176,"rank_overall":123,"rank_role":24,"bonus":0,"champion":false}
 {"season":"2051-B","team_id":"ravens","matches":28,"points":282,"assists":196,"defeats":268,"kda_avg":2.9649,"kda_pond":3.4297,"rank_overall":129,"rank_role":27,"bonus":0,"champion":true}
 {"season":"2052-A","team_id":"ravens","matches":14,"points":153,"assists":168,"defeats":150,"kda_avg":4.0081,"kda_pond":4.1763,"rank_overall":82,"rank_role":15,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"mantis","matches":14,"points":144,"assists":189,"defeats":137,"kda_avg":4.8511,"kda_pond":4.7939,"rank_overall":58,"rank_role":13,"bonus":0,"champion":false}

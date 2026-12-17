@@ -43,3 +43,4 @@
 {"season":"2050-A","team_id":"hyenas","matches":14,"points":144,"assists":119,"defeats":173,"kda_avg":1.9393,"kda_pond":2.947,"rank_overall":154,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"gorillas","matches":14,"points":110,"assists":124,"defeats":190,"kda_avg":1.4674,"kda_pond":2.6989,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"cobras","matches":14,"points":150,"assists":180,"defeats":142,"kda_avg":5.9389,"kda_pond":5.3026,"rank_overall":33,"rank_role":5,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"cobras","matches":14,"points":211,"assists":170,"defeats":153,"kda_avg":3.4743,"kda_pond":3.9907,"rank_overall":101,"rank_role":20,"bonus":1,"champion":false}

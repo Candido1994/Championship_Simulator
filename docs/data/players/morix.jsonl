@@ -45,3 +45,4 @@
 {"season":"2050-B","team_id":"mantis","matches":14,"points":118,"assists":170,"defeats":206,"kda_avg":2.0349,"kda_pond":3.0774,"rank_overall":153,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2051-B","team_id":"bears","matches":14,"points":132,"assists":157,"defeats":139,"kda_avg":4.6458,"kda_pond":4.5487,"rank_overall":59,"rank_role":11,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"bears","matches":22,"points":232,"assists":227,"defeats":208,"kda_avg":3.3874,"kda_pond":3.5815,"rank_overall":120,"rank_role":25,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"bears","matches":19,"points":176,"assists":202,"defeats":174,"kda_avg":4.5739,"kda_pond":4.493,"rank_overall":73,"rank_role":13,"bonus":0,"champion":false}

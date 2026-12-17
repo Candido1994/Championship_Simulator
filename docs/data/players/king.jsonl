@@ -49,3 +49,4 @@
 {"season":"2051-A","team_id":"piranhas","matches":14,"points":212,"assists":199,"defeats":92,"kda_avg":9.3227,"kda_pond":7.2811,"rank_overall":3,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2051-B","team_id":"piranhas","matches":14,"points":225,"assists":217,"defeats":123,"kda_avg":7.9614,"kda_pond":6.4828,"rank_overall":10,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2052-A","team_id":"piranhas","matches":17,"points":274,"assists":283,"defeats":124,"kda_avg":7.0378,"kda_pond":5.9894,"rank_overall":16,"rank_role":2,"bonus":5,"champion":false}
+{"season":"2052-B","team_id":"piranhas","matches":19,"points":355,"assists":278,"defeats":175,"kda_avg":4.122,"kda_pond":4.2983,"rank_overall":78,"rank_role":15,"bonus":5,"champion":false}

@@ -43,3 +43,4 @@
 {"season":"2050-B","team_id":"stallions","matches":17,"points":165,"assists":201,"defeats":179,"kda_avg":3.3938,"kda_pond":3.865,"rank_overall":106,"rank_role":23,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"stallions","matches":14,"points":155,"assists":134,"defeats":180,"kda_avg":2.2488,"kda_pond":3.1547,"rank_overall":143,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"bears","matches":22,"points":235,"assists":188,"defeats":237,"kda_avg":3.1201,"kda_pond":3.3516,"rank_overall":135,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"bears","matches":19,"points":214,"assists":211,"defeats":213,"kda_avg":2.8779,"kda_pond":3.4169,"rank_overall":142,"rank_role":29,"bonus":0,"champion":false}

@@ -43,3 +43,4 @@
 {"season":"2050-A","team_id":"crocodiles","matches":14,"points":143,"assists":161,"defeats":160,"kda_avg":2.3635,"kda_pond":3.1944,"rank_overall":141,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"mantis","matches":16,"points":175,"assists":168,"defeats":221,"kda_avg":1.837,"kda_pond":2.8038,"rank_overall":158,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"jaguars","matches":14,"points":167,"assists":147,"defeats":144,"kda_avg":3.4234,"kda_pond":3.8352,"rank_overall":102,"rank_role":23,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"jaguars","matches":14,"points":168,"assists":173,"defeats":178,"kda_avg":3.9393,"kda_pond":4.262,"rank_overall":81,"rank_role":17,"bonus":0,"champion":false}

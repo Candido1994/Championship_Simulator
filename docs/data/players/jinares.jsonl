@@ -46,3 +46,4 @@
 {"season":"2051-A","team_id":"komodos","matches":14,"points":149,"assists":178,"defeats":135,"kda_avg":4.1672,"kda_pond":4.2737,"rank_overall":73,"rank_role":14,"bonus":0,"champion":false}
 {"season":"2051-B","team_id":"komodos","matches":14,"points":142,"assists":182,"defeats":149,"kda_avg":2.5889,"kda_pond":3.3488,"rank_overall":135,"rank_role":27,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"ravens","matches":14,"points":134,"assists":169,"defeats":130,"kda_avg":5.6667,"kda_pond":5.1438,"rank_overall":36,"rank_role":7,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"ravens","matches":14,"points":162,"assists":160,"defeats":125,"kda_avg":5.793,"kda_pond":5.3433,"rank_overall":42,"rank_role":10,"bonus":0,"champion":false}

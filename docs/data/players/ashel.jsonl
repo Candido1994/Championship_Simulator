@@ -43,3 +43,4 @@
 {"season":"2050-B","team_id":"mustangs","matches":14,"points":149,"assists":164,"defeats":178,"kda_avg":4.1567,"kda_pond":4.3151,"rank_overall":84,"rank_role":14,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"mustangs","matches":14,"points":119,"assists":123,"defeats":162,"kda_avg":2.0287,"kda_pond":3.0263,"rank_overall":151,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"hyenas","matches":25,"points":279,"assists":247,"defeats":188,"kda_avg":6.674,"kda_pond":6.2146,"rank_overall":13,"rank_role":1,"bonus":0,"champion":true}
+{"season":"2052-B","team_id":"hyenas","matches":17,"points":202,"assists":155,"defeats":141,"kda_avg":3.8444,"kda_pond":4.1667,"rank_overall":87,"rank_role":19,"bonus":1,"champion":false}

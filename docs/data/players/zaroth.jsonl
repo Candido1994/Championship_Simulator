@@ -47,3 +47,4 @@
 {"season":"2050-B","team_id":"crocodiles","matches":14,"points":172,"assists":163,"defeats":132,"kda_avg":4.4838,"kda_pond":4.5059,"rank_overall":75,"rank_role":17,"bonus":0,"champion":false}
 {"season":"2051-A","team_id":"crocodiles","matches":14,"points":123,"assists":116,"defeats":176,"kda_avg":1.7882,"kda_pond":2.886,"rank_overall":154,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"ravens","matches":14,"points":183,"assists":134,"defeats":191,"kda_avg":2.1109,"kda_pond":3.0696,"rank_overall":149,"rank_role":28,"bonus":0,"champion":false}
+{"season":"2052-B","team_id":"ravens","matches":14,"points":167,"assists":161,"defeats":126,"kda_avg":5.418,"kda_pond":5.1246,"rank_overall":48,"rank_role":11,"bonus":0,"champion":false}
