@@ -46,3 +46,4 @@
 {"season":"2051-A","team_id":"falcons","matches":16,"points":119,"assists":164,"defeats":188,"kda_avg":3.0845,"kda_pond":3.5739,"rank_overall":117,"rank_role":22,"bonus":1,"champion":false}
 {"season":"2051-B","team_id":"falcons","matches":20,"points":190,"assists":196,"defeats":219,"kda_avg":2.4003,"kda_pond":2.9661,"rank_overall":155,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2052-B","team_id":"panthers","matches":14,"points":132,"assists":164,"defeats":158,"kda_avg":2.8141,"kda_pond":3.6056,"rank_overall":133,"rank_role":28,"bonus":0,"champion":false}
+{"season":"2053-A","team_id":"panthers","matches":14,"points":151,"assists":121,"defeats":158,"kda_avg":3.1881,"kda_pond":3.8364,"rank_overall":122,"rank_role":27,"bonus":0,"champion":false}

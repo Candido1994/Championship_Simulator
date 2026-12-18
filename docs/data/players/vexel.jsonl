@@ -47,3 +47,4 @@
 {"season":"2051-A","team_id":"hyenas","matches":16,"points":189,"assists":216,"defeats":165,"kda_avg":6.1591,"kda_pond":5.4211,"rank_overall":30,"rank_role":7,"bonus":1,"champion":false}
 {"season":"2051-B","team_id":"hyenas","matches":14,"points":116,"assists":150,"defeats":170,"kda_avg":1.7288,"kda_pond":2.8471,"rank_overall":159,"rank_role":32,"bonus":1,"champion":false}
 {"season":"2052-B","team_id":"panthers","matches":14,"points":112,"assists":135,"defeats":120,"kda_avg":3.1138,"kda_pond":3.7805,"rank_overall":118,"rank_role":27,"bonus":0,"champion":false}
+{"season":"2053-A","team_id":"panthers","matches":14,"points":166,"assists":168,"defeats":192,"kda_avg":3.6052,"kda_pond":4.0796,"rank_overall":107,"rank_role":24,"bonus":0,"champion":false}
