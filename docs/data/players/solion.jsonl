@@ -46,3 +46,4 @@
 {"season":"2051-B","team_id":"panthers","matches":14,"points":112,"assists":174,"defeats":124,"kda_avg":4.4822,"kda_pond":4.4532,"rank_overall":65,"rank_role":14,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"panthers","matches":14,"points":171,"assists":150,"defeats":175,"kda_avg":2.0315,"kda_pond":3.0233,"rank_overall":150,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"leopards","matches":14,"points":171,"assists":129,"defeats":156,"kda_avg":2.674,"kda_pond":3.5365,"rank_overall":142,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2053-B","team_id":"leopards","matches":14,"points":150,"assists":158,"defeats":153,"kda_avg":3.7291,"kda_pond":3.991,"rank_overall":85,"rank_role":15,"bonus":0,"champion":false}

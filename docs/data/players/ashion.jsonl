@@ -46,3 +46,4 @@
 {"season":"2051-B","team_id":"stallions","matches":17,"points":168,"assists":198,"defeats":178,"kda_avg":3.0255,"kda_pond":3.573,"rank_overall":116,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"stallions","matches":14,"points":156,"assists":110,"defeats":152,"kda_avg":2.6388,"kda_pond":3.3776,"rank_overall":132,"rank_role":26,"bonus":0,"champion":false}
 {"season":"2052-B","team_id":"stallions","matches":14,"points":132,"assists":151,"defeats":169,"kda_avg":2.092,"kda_pond":3.1844,"rank_overall":151,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2053-B","team_id":"sharks","matches":27,"points":312,"assists":258,"defeats":264,"kda_avg":3.9738,"kda_pond":4.1244,"rank_overall":74,"rank_role":19,"bonus":0,"champion":true}

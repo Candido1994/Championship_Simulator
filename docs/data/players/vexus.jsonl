@@ -51,3 +51,4 @@
 {"season":"2052-A","team_id":"scorpions","matches":14,"points":199,"assists":226,"defeats":107,"kda_avg":5.2433,"kda_pond":4.8968,"rank_overall":42,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2052-B","team_id":"scorpions","matches":14,"points":244,"assists":204,"defeats":106,"kda_avg":5.8865,"kda_pond":5.3979,"rank_overall":40,"rank_role":8,"bonus":5,"champion":false}
 {"season":"2053-A","team_id":"scorpions","matches":17,"points":307,"assists":279,"defeats":121,"kda_avg":10.7951,"kda_pond":9.0425,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2053-B","team_id":"owls","matches":26,"points":433,"assists":376,"defeats":208,"kda_avg":6.6228,"kda_pond":5.7593,"rank_overall":20,"rank_role":7,"bonus":5,"champion":false}

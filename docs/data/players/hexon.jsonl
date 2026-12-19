@@ -50,3 +50,4 @@
 {"season":"2051-B","team_id":"lynxes","matches":14,"points":140,"assists":145,"defeats":131,"kda_avg":4.3499,"kda_pond":4.3761,"rank_overall":70,"rank_role":13,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"lynxes","matches":18,"points":213,"assists":186,"defeats":220,"kda_avg":2.5982,"kda_pond":3.2847,"rank_overall":138,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"rhinos","matches":14,"points":140,"assists":140,"defeats":129,"kda_avg":4.0983,"kda_pond":4.3673,"rank_overall":84,"rank_role":21,"bonus":0,"champion":false}
+{"season":"2053-B","team_id":"rhinos","matches":16,"points":128,"assists":181,"defeats":176,"kda_avg":1.9486,"kda_pond":2.8493,"rank_overall":157,"rank_role":32,"bonus":0,"champion":false}

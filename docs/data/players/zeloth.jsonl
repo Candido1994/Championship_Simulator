@@ -53,3 +53,4 @@
 {"season":"2052-A","team_id":"eagles","matches":19,"points":325,"assists":268,"defeats":156,"kda_avg":4.9775,"kda_pond":4.8585,"rank_overall":44,"rank_role":8,"bonus":5,"champion":false}
 {"season":"2052-B","team_id":"eagles","matches":18,"points":280,"assists":295,"defeats":123,"kda_avg":9.7294,"kda_pond":8.3064,"rank_overall":6,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2053-A","team_id":"eagles","matches":19,"points":300,"assists":303,"defeats":153,"kda_avg":7.1259,"kda_pond":6.1907,"rank_overall":21,"rank_role":6,"bonus":5,"champion":false}
+{"season":"2053-B","team_id":"eagles","matches":14,"points":182,"assists":197,"defeats":105,"kda_avg":5.8043,"kda_pond":5.2015,"rank_overall":33,"rank_role":8,"bonus":5,"champion":false}

@@ -44,3 +44,4 @@
 {"season":"2051-A","team_id":"owls","matches":14,"points":156,"assists":153,"defeats":185,"kda_avg":1.7704,"kda_pond":2.8756,"rank_overall":155,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"mustangs","matches":16,"points":187,"assists":173,"defeats":222,"kda_avg":1.7976,"kda_pond":2.7734,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"buffalos","matches":28,"points":289,"assists":306,"defeats":296,"kda_avg":3.6624,"kda_pond":3.9189,"rank_overall":115,"rank_role":21,"bonus":0,"champion":true}
+{"season":"2053-B","team_id":"buffalos","matches":16,"points":159,"assists":189,"defeats":171,"kda_avg":3.996,"kda_pond":4.0847,"rank_overall":79,"rank_role":16,"bonus":0,"champion":false}

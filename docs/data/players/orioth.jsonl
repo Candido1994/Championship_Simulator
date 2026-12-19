@@ -44,3 +44,4 @@
 {"season":"2051-B","team_id":"ravens","matches":28,"points":322,"assists":304,"defeats":289,"kda_avg":3.2456,"kda_pond":3.2688,"rank_overall":141,"rank_role":31,"bonus":0,"champion":true}
 {"season":"2052-B","team_id":"hawks","matches":14,"points":167,"assists":132,"defeats":110,"kda_avg":3.476,"kda_pond":3.9918,"rank_overall":100,"rank_role":19,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"hawks","matches":14,"points":151,"assists":126,"defeats":155,"kda_avg":3.2832,"kda_pond":3.8918,"rank_overall":116,"rank_role":22,"bonus":0,"champion":false}
+{"season":"2053-B","team_id":"hawks","matches":18,"points":188,"assists":193,"defeats":159,"kda_avg":5.7607,"kda_pond":5.1159,"rank_overall":35,"rank_role":12,"bonus":0,"champion":false}

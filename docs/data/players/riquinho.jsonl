@@ -46,3 +46,4 @@
 {"season":"2051-A","team_id":"jaguars","matches":14,"points":138,"assists":164,"defeats":200,"kda_avg":1.5277,"kda_pond":2.734,"rank_overall":159,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2052-A","team_id":"condors","matches":16,"points":166,"assists":162,"defeats":161,"kda_avg":5.3781,"kda_pond":4.9537,"rank_overall":39,"rank_role":9,"bonus":0,"champion":false}
 {"season":"2052-B","team_id":"condors","matches":21,"points":235,"assists":234,"defeats":239,"kda_avg":2.4172,"kda_pond":3.0608,"rank_overall":155,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2053-B","team_id":"lynxes","matches":14,"points":108,"assists":137,"defeats":167,"kda_avg":2.1705,"kda_pond":3.0818,"rank_overall":145,"rank_role":28,"bonus":0,"champion":false}
