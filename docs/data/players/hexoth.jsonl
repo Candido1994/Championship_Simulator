@@ -47,3 +47,4 @@
 {"season":"2052-A","team_id":"barracudas","matches":16,"points":148,"assists":139,"defeats":149,"kda_avg":3.6895,"kda_pond":3.9247,"rank_overall":94,"rank_role":18,"bonus":0,"champion":false}
 {"season":"2052-B","team_id":"barracudas","matches":16,"points":141,"assists":202,"defeats":210,"kda_avg":1.9545,"kda_pond":2.9833,"rank_overall":157,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"leopards","matches":14,"points":111,"assists":128,"defeats":133,"kda_avg":3.0045,"kda_pond":3.5683,"rank_overall":118,"rank_role":27,"bonus":0,"champion":false}
+{"season":"2054-A","team_id":"leopards","matches":14,"points":156,"assists":137,"defeats":165,"kda_avg":2.3111,"kda_pond":3.25,"rank_overall":141,"rank_role":31,"bonus":0,"champion":false}

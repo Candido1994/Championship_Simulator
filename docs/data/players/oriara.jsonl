@@ -52,3 +52,4 @@
 {"season":"2052-B","team_id":"panthers","matches":14,"points":147,"assists":181,"defeats":140,"kda_avg":4.5674,"kda_pond":4.6284,"rank_overall":65,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"bears","matches":17,"points":199,"assists":182,"defeats":122,"kda_avg":6.2689,"kda_pond":5.6078,"rank_overall":33,"rank_role":6,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"bears","matches":16,"points":185,"assists":141,"defeats":105,"kda_avg":8.5912,"kda_pond":6.951,"rank_overall":6,"rank_role":1,"bonus":0,"champion":false}
+{"season":"2054-A","team_id":"bears","matches":14,"points":140,"assists":221,"defeats":164,"kda_avg":2.9062,"kda_pond":3.5972,"rank_overall":116,"rank_role":24,"bonus":1,"champion":false}

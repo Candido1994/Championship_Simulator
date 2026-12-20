@@ -47,3 +47,4 @@
 {"season":"2052-A","team_id":"buffalos","matches":25,"points":272,"assists":211,"defeats":292,"kda_avg":2.1901,"kda_pond":2.5544,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"barracudas","matches":17,"points":124,"assists":148,"defeats":157,"kda_avg":4.2148,"kda_pond":4.3509,"rank_overall":85,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"barracudas","matches":14,"points":130,"assists":117,"defeats":160,"kda_avg":3.9071,"kda_pond":4.0948,"rank_overall":77,"rank_role":20,"bonus":0,"champion":false}
+{"season":"2054-A","team_id":"barracudas","matches":14,"points":128,"assists":143,"defeats":149,"kda_avg":2.4215,"kda_pond":3.3144,"rank_overall":138,"rank_role":30,"bonus":0,"champion":false}
