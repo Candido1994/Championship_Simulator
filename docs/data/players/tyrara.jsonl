@@ -54,3 +54,4 @@
 {"season":"2053-A","team_id":"komodos","matches":21,"points":346,"assists":299,"defeats":181,"kda_avg":6.8363,"kda_pond":6.7125,"rank_overall":13,"rank_role":4,"bonus":5,"champion":false}
 {"season":"2053-B","team_id":"komodos","matches":14,"points":236,"assists":273,"defeats":124,"kda_avg":6.2316,"kda_pond":5.4508,"rank_overall":24,"rank_role":5,"bonus":5,"champion":false}
 {"season":"2054-A","team_id":"komodos","matches":24,"points":373,"assists":330,"defeats":166,"kda_avg":7.1079,"kda_pond":6.3921,"rank_overall":16,"rank_role":3,"bonus":5,"champion":false}
+{"season":"2054-B","team_id":"komodos","matches":25,"points":413,"assists":377,"defeats":195,"kda_avg":6.3898,"kda_pond":5.7045,"rank_overall":26,"rank_role":6,"bonus":5,"champion":false}

@@ -54,3 +54,4 @@
 {"season":"2053-A","team_id":"owls","matches":14,"points":232,"assists":169,"defeats":96,"kda_avg":7.81,"kda_pond":6.5325,"rank_overall":16,"rank_role":2,"bonus":4,"champion":false}
 {"season":"2053-B","team_id":"owls","matches":26,"points":420,"assists":390,"defeats":214,"kda_avg":4.8503,"kda_pond":4.591,"rank_overall":50,"rank_role":16,"bonus":5,"champion":false}
 {"season":"2054-A","team_id":"owls","matches":17,"points":276,"assists":260,"defeats":147,"kda_avg":6.6371,"kda_pond":5.8354,"rank_overall":26,"rank_role":4,"bonus":5,"champion":false}
+{"season":"2054-B","team_id":"owls","matches":17,"points":270,"assists":240,"defeats":126,"kda_avg":6.3829,"kda_pond":5.9254,"rank_overall":21,"rank_role":6,"bonus":5,"champion":false}

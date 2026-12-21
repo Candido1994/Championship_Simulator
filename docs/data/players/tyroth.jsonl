@@ -54,3 +54,4 @@
 {"season":"2053-A","team_id":"crocodiles","matches":18,"points":298,"assists":273,"defeats":136,"kda_avg":8.7876,"kda_pond":7.1239,"rank_overall":8,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2053-B","team_id":"crocodiles","matches":19,"points":269,"assists":231,"defeats":156,"kda_avg":4.4998,"kda_pond":4.442,"rank_overall":55,"rank_role":7,"bonus":5,"champion":false}
 {"season":"2054-A","team_id":"crocodiles","matches":14,"points":213,"assists":216,"defeats":90,"kda_avg":8.1471,"kda_pond":6.6543,"rank_overall":11,"rank_role":2,"bonus":5,"champion":false}
+{"season":"2054-B","team_id":"crocodiles","matches":14,"points":218,"assists":216,"defeats":146,"kda_avg":5.0611,"kda_pond":4.8188,"rank_overall":59,"rank_role":13,"bonus":5,"champion":false}

@@ -55,3 +55,4 @@
 {"season":"2053-A","team_id":"crocodiles","matches":18,"points":285,"assists":308,"defeats":135,"kda_avg":8.126,"kda_pond":7.2909,"rank_overall":7,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2053-B","team_id":"crocodiles","matches":19,"points":277,"assists":227,"defeats":146,"kda_avg":8.5208,"kda_pond":7.5734,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2054-A","team_id":"vipers","matches":19,"points":305,"assists":307,"defeats":148,"kda_avg":6.5783,"kda_pond":5.8056,"rank_overall":28,"rank_role":6,"bonus":5,"champion":false}
+{"season":"2054-B","team_id":"vipers","matches":19,"points":351,"assists":268,"defeats":153,"kda_avg":5.7027,"kda_pond":5.2856,"rank_overall":43,"rank_role":12,"bonus":5,"champion":false}

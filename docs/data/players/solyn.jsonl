@@ -46,3 +46,4 @@
 {"season":"2052-A","team_id":"panthers","matches":14,"points":145,"assists":122,"defeats":167,"kda_avg":2.4221,"kda_pond":3.2511,"rank_overall":141,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2053-A","team_id":"foxes","matches":14,"points":192,"assists":156,"defeats":124,"kda_avg":4.4837,"kda_pond":4.5921,"rank_overall":70,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"foxes","matches":14,"points":169,"assists":129,"defeats":166,"kda_avg":2.1423,"kda_pond":3.0653,"rank_overall":147,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2054-B","team_id":"mantis","matches":19,"points":214,"assists":173,"defeats":219,"kda_avg":2.3019,"kda_pond":3.0576,"rank_overall":147,"rank_role":30,"bonus":0,"champion":false}

@@ -50,3 +50,4 @@
 {"season":"2052-B","team_id":"piranhas","matches":19,"points":204,"assists":164,"defeats":233,"kda_avg":2.0775,"kda_pond":2.89,"rank_overall":158,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"hornets","matches":18,"points":230,"assists":190,"defeats":194,"kda_avg":2.8727,"kda_pond":3.36,"rank_overall":132,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2054-A","team_id":"hornets","matches":14,"points":107,"assists":141,"defeats":153,"kda_avg":3.25,"kda_pond":3.7977,"rank_overall":105,"rank_role":22,"bonus":0,"champion":false}
+{"season":"2054-B","team_id":"hornets","matches":26,"points":307,"assists":290,"defeats":272,"kda_avg":4.0173,"kda_pond":4.2851,"rank_overall":80,"rank_role":14,"bonus":0,"champion":true}
