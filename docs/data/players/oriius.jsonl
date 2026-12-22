@@ -45,3 +45,4 @@
 {"season":"2052-B","team_id":"owls","matches":16,"points":172,"assists":133,"defeats":163,"kda_avg":2.5151,"kda_pond":3.3213,"rank_overall":145,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"mustangs","matches":16,"points":191,"assists":159,"defeats":190,"kda_avg":1.9726,"kda_pond":2.8778,"rank_overall":155,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"cobras","matches":14,"points":117,"assists":161,"defeats":135,"kda_avg":4.215,"kda_pond":4.3252,"rank_overall":78,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2055-A","team_id":"cobras","matches":14,"points":134,"assists":112,"defeats":132,"kda_avg":2.997,"kda_pond":3.6207,"rank_overall":127,"rank_role":26,"bonus":0,"champion":false}

@@ -49,3 +49,4 @@
 {"season":"2053-A","team_id":"hyenas","matches":20,"points":213,"assists":218,"defeats":221,"kda_avg":3.1895,"kda_pond":3.6856,"rank_overall":132,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"hyenas","matches":14,"points":159,"assists":140,"defeats":170,"kda_avg":2.0241,"kda_pond":2.9964,"rank_overall":149,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"leopards","matches":14,"points":115,"assists":122,"defeats":123,"kda_avg":3.4162,"kda_pond":3.8593,"rank_overall":103,"rank_role":22,"bonus":0,"champion":false}
+{"season":"2055-A","team_id":"leopards","matches":14,"points":157,"assists":109,"defeats":146,"kda_avg":2.426,"kda_pond":3.2875,"rank_overall":139,"rank_role":26,"bonus":0,"champion":false}

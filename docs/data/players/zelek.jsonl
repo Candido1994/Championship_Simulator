@@ -50,3 +50,4 @@
 {"season":"2053-A","team_id":"cobras","matches":14,"points":185,"assists":149,"defeats":131,"kda_avg":5.0637,"kda_pond":4.9304,"rank_overall":50,"rank_role":14,"bonus":0,"champion":false}
 {"season":"2053-B","team_id":"cobras","matches":20,"points":217,"assists":247,"defeats":226,"kda_avg":2.3259,"kda_pond":2.9229,"rank_overall":152,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"gorillas","matches":14,"points":149,"assists":127,"defeats":124,"kda_avg":6.305,"kda_pond":5.5444,"rank_overall":33,"rank_role":8,"bonus":0,"champion":false}
+{"season":"2055-A","team_id":"gorillas","matches":14,"points":134,"assists":177,"defeats":144,"kda_avg":3.7421,"kda_pond":4.0553,"rank_overall":93,"rank_role":18,"bonus":0,"champion":false}

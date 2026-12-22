@@ -52,3 +52,4 @@
 {"season":"2053-A","team_id":"leopards","matches":14,"points":110,"assists":143,"defeats":188,"kda_avg":1.6859,"kda_pond":2.9601,"rank_overall":159,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2054-A","team_id":"scorpions","matches":16,"points":146,"assists":172,"defeats":179,"kda_avg":2.9194,"kda_pond":3.5429,"rank_overall":121,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"scorpions","matches":14,"points":132,"assists":138,"defeats":125,"kda_avg":2.9942,"kda_pond":3.6131,"rank_overall":115,"rank_role":22,"bonus":0,"champion":false}
+{"season":"2055-A","team_id":"scorpions","matches":19,"points":202,"assists":195,"defeats":181,"kda_avg":3.9391,"kda_pond":4.2353,"rank_overall":75,"rank_role":17,"bonus":0,"champion":false}

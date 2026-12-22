@@ -48,3 +48,4 @@
 {"season":"2053-A","team_id":"sharks","matches":26,"points":304,"assists":302,"defeats":340,"kda_avg":2.6314,"kda_pond":2.8838,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2054-A","team_id":"vipers","matches":19,"points":219,"assists":219,"defeats":189,"kda_avg":2.7784,"kda_pond":3.4492,"rank_overall":131,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"vipers","matches":19,"points":169,"assists":240,"defeats":175,"kda_avg":5.7097,"kda_pond":5.4228,"rank_overall":36,"rank_role":9,"bonus":0,"champion":false}
+{"season":"2055-A","team_id":"vipers","matches":14,"points":164,"assists":133,"defeats":121,"kda_avg":4.1447,"kda_pond":4.2901,"rank_overall":71,"rank_role":16,"bonus":0,"champion":false}
