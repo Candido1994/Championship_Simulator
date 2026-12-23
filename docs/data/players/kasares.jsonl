@@ -51,3 +51,4 @@
 {"season":"2054-A","team_id":"jaguars","matches":14,"points":114,"assists":152,"defeats":190,"kda_avg":2.7146,"kda_pond":3.4854,"rank_overall":125,"rank_role":24,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"buffalos","matches":14,"points":126,"assists":162,"defeats":159,"kda_avg":2.4753,"kda_pond":3.3104,"rank_overall":132,"rank_role":26,"bonus":0,"champion":false}
 {"season":"2055-A","team_id":"buffalos","matches":14,"points":149,"assists":90,"defeats":129,"kda_avg":5.0798,"kda_pond":4.8356,"rank_overall":45,"rank_role":10,"bonus":0,"champion":false}
+{"season":"2055-B","team_id":"buffalos","matches":14,"points":157,"assists":161,"defeats":163,"kda_avg":2.3882,"kda_pond":3.2557,"rank_overall":143,"rank_role":27,"bonus":0,"champion":false}

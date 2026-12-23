@@ -57,3 +57,4 @@
 {"season":"2054-A","team_id":"hornets","matches":14,"points":261,"assists":190,"defeats":123,"kda_avg":5.905,"kda_pond":5.3465,"rank_overall":33,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2054-B","team_id":"hornets","matches":26,"points":393,"assists":398,"defeats":213,"kda_avg":6.3446,"kda_pond":6.6091,"rank_overall":7,"rank_role":2,"bonus":5,"champion":true}
 {"season":"2055-A","team_id":"hornets","matches":14,"points":236,"assists":191,"defeats":128,"kda_avg":8.0807,"kda_pond":6.5861,"rank_overall":9,"rank_role":3,"bonus":5,"champion":false}
+{"season":"2055-B","team_id":"hornets","matches":17,"points":259,"assists":278,"defeats":142,"kda_avg":4.2941,"kda_pond":4.3969,"rank_overall":67,"rank_role":13,"bonus":5,"champion":false}

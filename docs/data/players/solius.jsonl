@@ -51,3 +51,4 @@
 {"season":"2054-A","team_id":"jaguars","matches":14,"points":145,"assists":157,"defeats":195,"kda_avg":2.078,"kda_pond":3.1141,"rank_overall":146,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"jaguars","matches":21,"points":200,"assists":234,"defeats":270,"kda_avg":3.477,"kda_pond":3.8826,"rank_overall":102,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2055-A","team_id":"jaguars","matches":17,"points":243,"assists":206,"defeats":160,"kda_avg":12.6979,"kda_pond":9.4388,"rank_overall":1,"rank_role":1,"bonus":0,"champion":false}
+{"season":"2055-B","team_id":"panthers","matches":14,"points":127,"assists":198,"defeats":129,"kda_avg":5.3301,"kda_pond":4.9719,"rank_overall":43,"rank_role":10,"bonus":2,"champion":false}

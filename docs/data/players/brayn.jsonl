@@ -50,3 +50,4 @@
 {"season":"2053-B","team_id":"mantis","matches":16,"points":149,"assists":197,"defeats":167,"kda_avg":3.0744,"kda_pond":3.5421,"rank_overall":121,"rank_role":23,"bonus":0,"champion":false}
 {"season":"2054-A","team_id":"mantis","matches":14,"points":103,"assists":158,"defeats":173,"kda_avg":2.0305,"kda_pond":3.0864,"rank_overall":149,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2055-A","team_id":"hyenas","matches":14,"points":123,"assists":177,"defeats":182,"kda_avg":3.917,"kda_pond":4.1573,"rank_overall":81,"rank_role":20,"bonus":0,"champion":false}
+{"season":"2055-B","team_id":"hyenas","matches":19,"points":211,"assists":234,"defeats":189,"kda_avg":8.1803,"kda_pond":7.3024,"rank_overall":6,"rank_role":3,"bonus":0,"champion":false}

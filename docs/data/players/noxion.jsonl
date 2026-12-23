@@ -52,3 +52,4 @@
 {"season":"2053-B","team_id":"hornets","matches":18,"points":173,"assists":219,"defeats":187,"kda_avg":3.0667,"kda_pond":3.4143,"rank_overall":129,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"wolverines","matches":17,"points":167,"assists":203,"defeats":155,"kda_avg":7.8383,"kda_pond":6.4884,"rank_overall":8,"rank_role":1,"bonus":0,"champion":false}
 {"season":"2055-A","team_id":"wolverines","matches":17,"points":192,"assists":155,"defeats":183,"kda_avg":2.9751,"kda_pond":3.6262,"rank_overall":126,"rank_role":27,"bonus":1,"champion":false}
+{"season":"2055-B","team_id":"wolverines","matches":14,"points":139,"assists":181,"defeats":129,"kda_avg":5.713,"kda_pond":5.1952,"rank_overall":32,"rank_role":7,"bonus":0,"champion":false}

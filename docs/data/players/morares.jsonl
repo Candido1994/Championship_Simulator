@@ -56,3 +56,4 @@
 {"season":"2054-A","team_id":"rhinos","matches":22,"points":320,"assists":289,"defeats":197,"kda_avg":4.8819,"kda_pond":4.6673,"rank_overall":63,"rank_role":12,"bonus":4,"champion":false}
 {"season":"2054-B","team_id":"rhinos","matches":20,"points":289,"assists":245,"defeats":152,"kda_avg":8.4163,"kda_pond":7.4982,"rank_overall":2,"rank_role":1,"bonus":4,"champion":false}
 {"season":"2055-A","team_id":"rhinos","matches":16,"points":247,"assists":244,"defeats":111,"kda_avg":7.5352,"kda_pond":6.5548,"rank_overall":10,"rank_role":2,"bonus":5,"champion":false}
+{"season":"2055-B","team_id":"rhinos","matches":19,"points":347,"assists":279,"defeats":147,"kda_avg":8.1395,"kda_pond":6.7627,"rank_overall":12,"rank_role":3,"bonus":5,"champion":false}
