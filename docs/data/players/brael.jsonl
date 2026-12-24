@@ -52,3 +52,4 @@
 {"season":"2054-A","team_id":"panthers","matches":14,"points":145,"assists":152,"defeats":130,"kda_avg":3.3377,"kda_pond":3.8489,"rank_overall":98,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"panthers","matches":17,"points":191,"assists":154,"defeats":206,"kda_avg":1.8715,"kda_pond":2.8173,"rank_overall":157,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2055-B","team_id":"owls","matches":27,"points":304,"assists":304,"defeats":289,"kda_avg":4.3178,"kda_pond":4.2278,"rank_overall":76,"rank_role":15,"bonus":0,"champion":false}
+{"season":"2056-A","team_id":"owls","matches":24,"points":205,"assists":274,"defeats":206,"kda_avg":4.8417,"kda_pond":4.3226,"rank_overall":65,"rank_role":11,"bonus":0,"champion":false}

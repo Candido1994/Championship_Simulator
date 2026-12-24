@@ -53,3 +53,4 @@
 {"season":"2053-B","team_id":"rhinos","matches":16,"points":128,"assists":181,"defeats":176,"kda_avg":1.9486,"kda_pond":2.8493,"rank_overall":157,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2054-B","team_id":"hyenas","matches":14,"points":124,"assists":134,"defeats":158,"kda_avg":1.8519,"kda_pond":2.9468,"rank_overall":152,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2055-B","team_id":"foxes","matches":14,"points":149,"assists":163,"defeats":144,"kda_avg":3.6244,"kda_pond":3.9769,"rank_overall":92,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2056-A","team_id":"foxes","matches":14,"points":98,"assists":138,"defeats":142,"kda_avg":2.203,"kda_pond":3.0874,"rank_overall":155,"rank_role":31,"bonus":0,"champion":false}
