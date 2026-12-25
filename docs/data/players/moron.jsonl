@@ -54,3 +54,4 @@
 {"season":"2054-B","team_id":"hawks","matches":14,"points":150,"assists":138,"defeats":137,"kda_avg":3.3057,"kda_pond":3.7948,"rank_overall":109,"rank_role":19,"bonus":0,"champion":false}
 {"season":"2055-A","team_id":"hawks","matches":24,"points":275,"assists":277,"defeats":288,"kda_avg":3.5957,"kda_pond":4.0936,"rank_overall":86,"rank_role":13,"bonus":0,"champion":true}
 {"season":"2055-B","team_id":"hawks","matches":14,"points":121,"assists":139,"defeats":177,"kda_avg":1.9445,"kda_pond":2.9969,"rank_overall":153,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2056-B","team_id":"jaguars","matches":14,"points":146,"assists":151,"defeats":167,"kda_avg":2.9626,"kda_pond":3.5794,"rank_overall":113,"rank_role":22,"bonus":0,"champion":false}

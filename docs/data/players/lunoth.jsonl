@@ -57,3 +57,4 @@
 {"season":"2055-A","team_id":"foxes","matches":14,"points":183,"assists":143,"defeats":144,"kda_avg":5.9773,"kda_pond":5.3591,"rank_overall":35,"rank_role":6,"bonus":1,"champion":false}
 {"season":"2055-B","team_id":"foxes","matches":14,"points":180,"assists":181,"defeats":153,"kda_avg":3.5332,"kda_pond":3.9237,"rank_overall":97,"rank_role":23,"bonus":1,"champion":false}
 {"season":"2056-A","team_id":"foxes","matches":14,"points":137,"assists":120,"defeats":165,"kda_avg":2.4597,"kda_pond":3.2371,"rank_overall":142,"rank_role":27,"bonus":0,"champion":false}
+{"season":"2056-B","team_id":"foxes","matches":14,"points":156,"assists":138,"defeats":150,"kda_avg":4.6321,"kda_pond":4.5533,"rank_overall":57,"rank_role":13,"bonus":0,"champion":false}

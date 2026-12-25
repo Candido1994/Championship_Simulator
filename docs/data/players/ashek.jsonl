@@ -50,3 +50,4 @@
 {"season":"2054-A","team_id":"komodos","matches":24,"points":310,"assists":286,"defeats":261,"kda_avg":2.6502,"kda_pond":3.0773,"rank_overall":151,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2055-A","team_id":"stallions","matches":16,"points":154,"assists":158,"defeats":166,"kda_avg":3.7551,"kda_pond":3.9874,"rank_overall":99,"rank_role":17,"bonus":0,"champion":false}
 {"season":"2055-B","team_id":"stallions","matches":16,"points":127,"assists":149,"defeats":179,"kda_avg":2.1325,"kda_pond":2.9926,"rank_overall":154,"rank_role":31,"bonus":0,"champion":false}
+{"season":"2056-B","team_id":"ravens","matches":14,"points":101,"assists":142,"defeats":180,"kda_avg":2.0005,"kda_pond":3.0182,"rank_overall":151,"rank_role":30,"bonus":0,"champion":false}
