@@ -54,3 +54,4 @@
 {"season":"2055-A","team_id":"condors","matches":16,"points":146,"assists":157,"defeats":161,"kda_avg":3.4024,"kda_pond":3.7751,"rank_overall":111,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2055-B","team_id":"condors","matches":20,"points":212,"assists":213,"defeats":201,"kda_avg":3.0214,"kda_pond":3.5339,"rank_overall":128,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"lynxes","matches":17,"points":189,"assists":227,"defeats":166,"kda_avg":4.5326,"kda_pond":4.4372,"rank_overall":65,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2057-A","team_id":"lynxes","matches":14,"points":156,"assists":146,"defeats":173,"kda_avg":4.4052,"kda_pond":4.4025,"rank_overall":66,"rank_role":15,"bonus":0,"champion":false}

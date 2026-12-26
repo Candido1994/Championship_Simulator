@@ -54,3 +54,4 @@
 {"season":"2055-A","team_id":"stallions","matches":16,"points":144,"assists":149,"defeats":179,"kda_avg":3.2197,"kda_pond":3.7246,"rank_overall":115,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2055-B","team_id":"stallions","matches":16,"points":196,"assists":170,"defeats":187,"kda_avg":2.2449,"kda_pond":3.0731,"rank_overall":151,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"cobras","matches":26,"points":298,"assists":269,"defeats":226,"kda_avg":4.5849,"kda_pond":4.228,"rank_overall":74,"rank_role":12,"bonus":0,"champion":false}
+{"season":"2057-A","team_id":"cobras","matches":14,"points":155,"assists":147,"defeats":159,"kda_avg":3.8135,"kda_pond":4.0573,"rank_overall":89,"rank_role":21,"bonus":0,"champion":false}

@@ -54,3 +54,4 @@
 {"season":"2055-A","team_id":"barracudas","matches":20,"points":182,"assists":204,"defeats":189,"kda_avg":3.3919,"kda_pond":3.7174,"rank_overall":120,"rank_role":24,"bonus":0,"champion":false}
 {"season":"2055-B","team_id":"barracudas","matches":14,"points":141,"assists":147,"defeats":159,"kda_avg":2.4301,"kda_pond":3.2802,"rank_overall":142,"rank_role":26,"bonus":0,"champion":false}
 {"season":"2056-A","team_id":"barracudas","matches":14,"points":173,"assists":130,"defeats":161,"kda_avg":2.2272,"kda_pond":3.1015,"rank_overall":152,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2057-A","team_id":"lions","matches":14,"points":92,"assists":145,"defeats":129,"kda_avg":3.4282,"kda_pond":3.8325,"rank_overall":100,"rank_role":19,"bonus":0,"champion":false}

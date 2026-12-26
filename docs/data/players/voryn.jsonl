@@ -59,3 +59,4 @@
 {"season":"2055-B","team_id":"barracudas","matches":14,"points":247,"assists":206,"defeats":130,"kda_avg":6.9308,"kda_pond":5.9056,"rank_overall":19,"rank_role":5,"bonus":5,"champion":false}
 {"season":"2056-A","team_id":"barracudas","matches":14,"points":216,"assists":230,"defeats":86,"kda_avg":14.4111,"kda_pond":10.2088,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2056-B","team_id":"cobras","matches":26,"points":385,"assists":446,"defeats":180,"kda_avg":10.6794,"kda_pond":8.8972,"rank_overall":2,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2057-A","team_id":"cobras","matches":14,"points":194,"assists":204,"defeats":123,"kda_avg":6.1676,"kda_pond":5.4305,"rank_overall":24,"rank_role":5,"bonus":5,"champion":false}
