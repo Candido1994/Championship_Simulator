@@ -53,3 +53,4 @@
 {"season":"2055-B","team_id":"lions","matches":17,"points":178,"assists":161,"defeats":137,"kda_avg":5.3338,"kda_pond":4.9782,"rank_overall":42,"rank_role":9,"bonus":0,"champion":false}
 {"season":"2056-A","team_id":"lions","matches":14,"points":161,"assists":119,"defeats":143,"kda_avg":5.2789,"kda_pond":4.8816,"rank_overall":40,"rank_role":7,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"lions","matches":22,"points":214,"assists":224,"defeats":235,"kda_avg":2.7493,"kda_pond":3.1627,"rank_overall":146,"rank_role":30,"bonus":0,"champion":false}
+{"season":"2057-B","team_id":"rhinos","matches":14,"points":129,"assists":120,"defeats":162,"kda_avg":3.4144,"kda_pond":3.8927,"rank_overall":102,"rank_role":20,"bonus":0,"champion":false}

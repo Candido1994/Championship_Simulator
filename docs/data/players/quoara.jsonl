@@ -52,3 +52,4 @@
 {"season":"2055-B","team_id":"gorillas","matches":14,"points":126,"assists":150,"defeats":191,"kda_avg":1.6369,"kda_pond":2.8175,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"stallions","matches":14,"points":125,"assists":184,"defeats":135,"kda_avg":3.3814,"kda_pond":3.8237,"rank_overall":102,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2057-A","team_id":"stallions","matches":14,"points":126,"assists":174,"defeats":141,"kda_avg":5.7702,"kda_pond":5.1987,"rank_overall":30,"rank_role":5,"bonus":0,"champion":false}
+{"season":"2057-B","team_id":"stallions","matches":19,"points":197,"assists":221,"defeats":152,"kda_avg":6.0488,"kda_pond":5.44,"rank_overall":37,"rank_role":7,"bonus":1,"champion":false}

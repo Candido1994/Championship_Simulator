@@ -61,3 +61,4 @@
 {"season":"2056-A","team_id":"mustangs","matches":22,"points":333,"assists":300,"defeats":205,"kda_avg":4.4914,"kda_pond":4.339,"rank_overall":62,"rank_role":11,"bonus":5,"champion":false}
 {"season":"2056-B","team_id":"mustangs","matches":16,"points":265,"assists":278,"defeats":124,"kda_avg":7.7575,"kda_pond":6.408,"rank_overall":12,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2057-A","team_id":"mustangs","matches":14,"points":204,"assists":189,"defeats":64,"kda_avg":14.2124,"kda_pond":10.1233,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2057-B","team_id":"lynxes","matches":14,"points":207,"assists":223,"defeats":77,"kda_avg":13.9176,"kda_pond":10.0196,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
