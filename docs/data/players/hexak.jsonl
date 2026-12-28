@@ -57,3 +57,4 @@
 {"season":"2056-A","team_id":"sharks","matches":17,"points":170,"assists":214,"defeats":192,"kda_avg":2.919,"kda_pond":3.4139,"rank_overall":129,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"sharks","matches":17,"points":169,"assists":181,"defeats":224,"kda_avg":1.7499,"kda_pond":2.727,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"hyenas","matches":14,"points":146,"assists":144,"defeats":142,"kda_avg":6.58,"kda_pond":5.7393,"rank_overall":24,"rank_role":3,"bonus":0,"champion":false}
+{"season":"2058-A","team_id":"hyenas","matches":23,"points":294,"assists":244,"defeats":235,"kda_avg":4.6535,"kda_pond":4.9025,"rank_overall":44,"rank_role":10,"bonus":1,"champion":true}

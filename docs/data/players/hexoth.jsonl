@@ -53,3 +53,4 @@
 {"season":"2056-A","team_id":"stallions","matches":14,"points":166,"assists":135,"defeats":156,"kda_avg":2.4894,"kda_pond":3.2545,"rank_overall":140,"rank_role":27,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"stallions","matches":14,"points":143,"assists":148,"defeats":188,"kda_avg":1.8646,"kda_pond":2.9389,"rank_overall":156,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"condors","matches":19,"points":235,"assists":194,"defeats":154,"kda_avg":5.0114,"kda_pond":4.8307,"rank_overall":54,"rank_role":10,"bonus":0,"champion":false}
+{"season":"2058-A","team_id":"condors","matches":17,"points":172,"assists":175,"defeats":199,"kda_avg":2.9174,"kda_pond":3.4651,"rank_overall":132,"rank_role":30,"bonus":0,"champion":false}

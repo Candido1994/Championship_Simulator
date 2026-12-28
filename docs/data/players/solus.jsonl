@@ -56,3 +56,4 @@
 {"season":"2056-A","team_id":"ravens","matches":14,"points":125,"assists":160,"defeats":143,"kda_avg":3.7461,"kda_pond":3.9876,"rank_overall":87,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2056-B","team_id":"ravens","matches":14,"points":163,"assists":102,"defeats":178,"kda_avg":1.9577,"kda_pond":2.9932,"rank_overall":152,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"lions","matches":14,"points":131,"assists":164,"defeats":134,"kda_avg":2.8596,"kda_pond":3.5691,"rank_overall":116,"rank_role":21,"bonus":0,"champion":false}
+{"season":"2058-A","team_id":"lions","matches":14,"points":136,"assists":162,"defeats":132,"kda_avg":4.9017,"kda_pond":4.7129,"rank_overall":55,"rank_role":13,"bonus":0,"champion":false}

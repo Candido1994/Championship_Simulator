@@ -60,3 +60,4 @@
 {"season":"2056-B","team_id":"owls","matches":17,"points":259,"assists":282,"defeats":78,"kda_avg":14.5737,"kda_pond":10.9042,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2057-A","team_id":"falcons","matches":14,"points":191,"assists":186,"defeats":107,"kda_avg":6.0577,"kda_pond":5.3664,"rank_overall":25,"rank_role":7,"bonus":5,"champion":false}
 {"season":"2057-B","team_id":"falcons","matches":14,"points":208,"assists":218,"defeats":92,"kda_avg":6.3938,"kda_pond":5.6307,"rank_overall":31,"rank_role":5,"bonus":5,"champion":false}
+{"season":"2058-A","team_id":"falcons","matches":14,"points":174,"assists":208,"defeats":119,"kda_avg":6.9036,"kda_pond":5.8806,"rank_overall":19,"rank_role":7,"bonus":5,"champion":false}
