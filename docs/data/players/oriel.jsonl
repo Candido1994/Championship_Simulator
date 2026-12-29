@@ -62,3 +62,4 @@
 {"season":"2057-A","team_id":"stallions","matches":14,"points":194,"assists":181,"defeats":97,"kda_avg":7.5901,"kda_pond":6.2603,"rank_overall":10,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2057-B","team_id":"stallions","matches":19,"points":245,"assists":273,"defeats":143,"kda_avg":6.488,"kda_pond":5.9515,"rank_overall":18,"rank_role":5,"bonus":5,"champion":false}
 {"season":"2058-A","team_id":"stallions","matches":24,"points":330,"assists":353,"defeats":160,"kda_avg":8.4542,"kda_pond":7.3104,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2058-B","team_id":"wolverines","matches":25,"points":376,"assists":384,"defeats":182,"kda_avg":8.1355,"kda_pond":7.7241,"rank_overall":7,"rank_role":2,"bonus":5,"champion":false}

@@ -56,3 +56,4 @@
 {"season":"2056-B","team_id":"owls","matches":17,"points":159,"assists":167,"defeats":183,"kda_avg":2.5095,"kda_pond":3.1667,"rank_overall":145,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"buffalos","matches":14,"points":160,"assists":137,"defeats":136,"kda_avg":7.1808,"kda_pond":6.0898,"rank_overall":16,"rank_role":4,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"buffalos","matches":18,"points":212,"assists":233,"defeats":154,"kda_avg":8.0695,"kda_pond":6.5617,"rank_overall":8,"rank_role":3,"bonus":1,"champion":false}
+{"season":"2058-B","team_id":"buffalos","matches":18,"points":181,"assists":249,"defeats":161,"kda_avg":7.2399,"kda_pond":6.5652,"rank_overall":15,"rank_role":3,"bonus":2,"champion":false}

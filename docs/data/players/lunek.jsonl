@@ -54,3 +54,4 @@
 {"season":"2056-B","team_id":"bears","matches":18,"points":158,"assists":210,"defeats":222,"kda_avg":1.8483,"kda_pond":2.7096,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"wolves","matches":14,"points":109,"assists":120,"defeats":152,"kda_avg":2.4759,"kda_pond":3.3453,"rank_overall":132,"rank_role":26,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"wolves","matches":14,"points":120,"assists":171,"defeats":119,"kda_avg":4.4307,"kda_pond":4.438,"rank_overall":70,"rank_role":12,"bonus":0,"champion":false}
+{"season":"2058-B","team_id":"wolves","matches":16,"points":156,"assists":190,"defeats":210,"kda_avg":3.0361,"kda_pond":3.5329,"rank_overall":108,"rank_role":22,"bonus":0,"champion":false}

@@ -53,3 +53,4 @@
 {"season":"2056-A","team_id":"jaguars","matches":19,"points":202,"assists":234,"defeats":206,"kda_avg":2.2997,"kda_pond":2.9357,"rank_overall":158,"rank_role":32,"bonus":1,"champion":false}
 {"season":"2057-A","team_id":"komodos","matches":25,"points":233,"assists":254,"defeats":255,"kda_avg":3.2499,"kda_pond":3.5699,"rank_overall":117,"rank_role":23,"bonus":0,"champion":true}
 {"season":"2057-B","team_id":"komodos","matches":21,"points":226,"assists":187,"defeats":263,"kda_avg":2.1916,"kda_pond":2.8826,"rank_overall":158,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2058-B","team_id":"panthers","matches":14,"points":112,"assists":132,"defeats":182,"kda_avg":1.9875,"kda_pond":3.0132,"rank_overall":150,"rank_role":29,"bonus":0,"champion":false}

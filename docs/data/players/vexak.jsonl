@@ -55,3 +55,4 @@
 {"season":"2057-A","team_id":"crocodiles","matches":16,"points":213,"assists":208,"defeats":155,"kda_avg":5.8471,"kda_pond":5.2554,"rank_overall":29,"rank_role":8,"bonus":2,"champion":false}
 {"season":"2057-B","team_id":"crocodiles","matches":16,"points":217,"assists":189,"defeats":169,"kda_avg":4.0546,"kda_pond":4.2333,"rank_overall":81,"rank_role":14,"bonus":2,"champion":false}
 {"season":"2058-A","team_id":"crocodiles","matches":21,"points":312,"assists":255,"defeats":229,"kda_avg":5.1526,"kda_pond":4.6529,"rank_overall":57,"rank_role":14,"bonus":2,"champion":false}
+{"season":"2058-B","team_id":"crocodiles","matches":20,"points":242,"assists":255,"defeats":190,"kda_avg":4.3639,"kda_pond":4.5064,"rank_overall":54,"rank_role":16,"bonus":2,"champion":false}
