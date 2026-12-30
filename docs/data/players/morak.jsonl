@@ -54,3 +54,4 @@
 {"season":"2057-A","team_id":"lynxes","matches":14,"points":142,"assists":156,"defeats":180,"kda_avg":2.0139,"kda_pond":3.0076,"rank_overall":151,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"eagles","matches":14,"points":157,"assists":174,"defeats":122,"kda_avg":4.7886,"kda_pond":4.6469,"rank_overall":59,"rank_role":14,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"eagles","matches":20,"points":261,"assists":156,"defeats":237,"kda_avg":2.871,"kda_pond":3.4893,"rank_overall":111,"rank_role":20,"bonus":0,"champion":false}
+{"season":"2059-A","team_id":"eagles","matches":26,"points":290,"assists":323,"defeats":219,"kda_avg":4.1827,"kda_pond":4.1084,"rank_overall":105,"rank_role":20,"bonus":0,"champion":true}

@@ -57,3 +57,4 @@
 {"season":"2057-A","team_id":"eagles","matches":14,"points":130,"assists":145,"defeats":162,"kda_avg":2.3292,"kda_pond":3.1915,"rank_overall":141,"rank_role":29,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"eagles","matches":14,"points":124,"assists":140,"defeats":189,"kda_avg":1.8866,"kda_pond":3.0015,"rank_overall":154,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"hornets","matches":25,"points":242,"assists":216,"defeats":281,"kda_avg":3.2903,"kda_pond":3.6447,"rank_overall":102,"rank_role":22,"bonus":0,"champion":true}
+{"season":"2059-A","team_id":"hornets","matches":21,"points":249,"assists":204,"defeats":202,"kda_avg":4.5919,"kda_pond":4.9713,"rank_overall":52,"rank_role":12,"bonus":0,"champion":false}
