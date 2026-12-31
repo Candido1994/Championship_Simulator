@@ -61,3 +61,4 @@
 {"season":"2057-B","team_id":"eagles","matches":14,"points":145,"assists":131,"defeats":205,"kda_avg":1.4543,"kda_pond":2.7494,"rank_overall":160,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"cobras","matches":20,"points":220,"assists":181,"defeats":208,"kda_avg":3.2586,"kda_pond":3.4848,"rank_overall":113,"rank_role":21,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"cobras","matches":14,"points":155,"assists":145,"defeats":136,"kda_avg":3.7567,"kda_pond":4.1563,"rank_overall":100,"rank_role":17,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"cobras","matches":14,"points":135,"assists":148,"defeats":128,"kda_avg":4.0956,"kda_pond":4.3703,"rank_overall":82,"rank_role":12,"bonus":0,"champion":false}

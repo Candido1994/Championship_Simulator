@@ -57,3 +57,4 @@
 {"season":"2057-A","team_id":"hornets","matches":19,"points":260,"assists":248,"defeats":208,"kda_avg":3.9578,"kda_pond":4.0596,"rank_overall":88,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2057-B","team_id":"hornets","matches":22,"points":205,"assists":239,"defeats":239,"kda_avg":2.6571,"kda_pond":3.1706,"rank_overall":144,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"tigers","matches":14,"points":149,"assists":135,"defeats":231,"kda_avg":1.372,"kda_pond":2.6542,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"vipers","matches":14,"points":138,"assists":114,"defeats":110,"kda_avg":3.7982,"kda_pond":4.1968,"rank_overall":93,"rank_role":18,"bonus":0,"champion":false}

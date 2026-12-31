@@ -59,3 +59,4 @@
 {"season":"2058-A","team_id":"eagles","matches":14,"points":169,"assists":156,"defeats":145,"kda_avg":5.1211,"kda_pond":4.8408,"rank_overall":48,"rank_role":10,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"eagles","matches":20,"points":187,"assists":204,"defeats":245,"kda_avg":3.6621,"kda_pond":3.7656,"rank_overall":93,"rank_role":17,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"eagles","matches":26,"points":233,"assists":248,"defeats":232,"kda_avg":3.885,"kda_pond":3.8004,"rank_overall":126,"rank_role":22,"bonus":0,"champion":true}
+{"season":"2059-B","team_id":"eagles","matches":18,"points":181,"assists":226,"defeats":169,"kda_avg":4.9868,"kda_pond":4.753,"rank_overall":65,"rank_role":18,"bonus":0,"champion":false}

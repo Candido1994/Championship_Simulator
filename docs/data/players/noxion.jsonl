@@ -58,3 +58,4 @@
 {"season":"2057-B","team_id":"tigers","matches":14,"points":95,"assists":115,"defeats":144,"kda_avg":2.7769,"kda_pond":3.5209,"rank_overall":119,"rank_role":22,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"tigers","matches":19,"points":194,"assists":220,"defeats":198,"kda_avg":2.8711,"kda_pond":3.3566,"rank_overall":143,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"barracudas","matches":14,"points":149,"assists":133,"defeats":148,"kda_avg":3.3249,"kda_pond":3.9044,"rank_overall":120,"rank_role":25,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"barracudas","matches":14,"points":163,"assists":155,"defeats":144,"kda_avg":3.4096,"kda_pond":3.9701,"rank_overall":112,"rank_role":25,"bonus":0,"champion":false}

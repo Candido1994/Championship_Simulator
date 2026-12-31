@@ -57,3 +57,4 @@
 {"season":"2057-B","team_id":"lions","matches":14,"points":149,"assists":129,"defeats":127,"kda_avg":4.352,"kda_pond":4.4396,"rank_overall":70,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"lions","matches":14,"points":112,"assists":128,"defeats":172,"kda_avg":1.6017,"kda_pond":2.7878,"rank_overall":159,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"owls","matches":14,"points":113,"assists":144,"defeats":158,"kda_avg":2.594,"kda_pond":3.478,"rank_overall":139,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"owls","matches":20,"points":217,"assists":219,"defeats":191,"kda_avg":3.3575,"kda_pond":4.0018,"rank_overall":110,"rank_role":21,"bonus":0,"champion":false}

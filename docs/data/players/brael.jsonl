@@ -59,3 +59,4 @@
 {"season":"2058-A","team_id":"owls","matches":14,"points":180,"assists":158,"defeats":147,"kda_avg":4.5203,"kda_pond":4.4903,"rank_overall":66,"rank_role":15,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"owls","matches":14,"points":147,"assists":161,"defeats":128,"kda_avg":4.1548,"kda_pond":4.2774,"rank_overall":65,"rank_role":10,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"owls","matches":14,"points":120,"assists":151,"defeats":141,"kda_avg":3.5531,"kda_pond":4.0376,"rank_overall":109,"rank_role":21,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"owls","matches":20,"points":227,"assists":181,"defeats":158,"kda_avg":5.0859,"kda_pond":4.8479,"rank_overall":59,"rank_role":16,"bonus":0,"champion":false}

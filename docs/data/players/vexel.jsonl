@@ -60,3 +60,4 @@
 {"season":"2058-A","team_id":"jaguars","matches":17,"points":189,"assists":177,"defeats":179,"kda_avg":3.3559,"kda_pond":3.7193,"rank_overall":116,"rank_role":25,"bonus":1,"champion":false}
 {"season":"2058-B","team_id":"jaguars","matches":14,"points":173,"assists":150,"defeats":136,"kda_avg":5.2942,"kda_pond":4.9421,"rank_overall":45,"rank_role":11,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"jaguars","matches":14,"points":160,"assists":120,"defeats":132,"kda_avg":4.2693,"kda_pond":4.4553,"rank_overall":75,"rank_role":16,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"jaguars","matches":14,"points":144,"assists":138,"defeats":158,"kda_avg":3.6068,"kda_pond":4.0852,"rank_overall":102,"rank_role":23,"bonus":0,"champion":false}

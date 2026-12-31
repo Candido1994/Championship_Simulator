@@ -58,3 +58,4 @@
 {"season":"2057-A","team_id":"scorpions","matches":20,"points":219,"assists":143,"defeats":205,"kda_avg":2.592,"kda_pond":3.1003,"rank_overall":146,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"owls","matches":14,"points":130,"assists":139,"defeats":155,"kda_avg":3.0869,"kda_pond":3.6542,"rank_overall":119,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"owls","matches":14,"points":135,"assists":166,"defeats":172,"kda_avg":2.2136,"kda_pond":3.1451,"rank_overall":143,"rank_role":31,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"leopards","matches":14,"points":139,"assists":169,"defeats":174,"kda_avg":4.308,"kda_pond":4.4942,"rank_overall":76,"rank_role":14,"bonus":0,"champion":false}

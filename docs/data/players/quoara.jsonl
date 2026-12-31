@@ -56,3 +56,4 @@
 {"season":"2058-A","team_id":"stallions","matches":24,"points":318,"assists":289,"defeats":243,"kda_avg":5.1246,"kda_pond":4.9647,"rank_overall":41,"rank_role":8,"bonus":1,"champion":false}
 {"season":"2058-B","team_id":"stallions","matches":16,"points":159,"assists":174,"defeats":152,"kda_avg":3.7467,"kda_pond":3.9877,"rank_overall":84,"rank_role":15,"bonus":1,"champion":false}
 {"season":"2059-A","team_id":"stallions","matches":14,"points":165,"assists":161,"defeats":163,"kda_avg":2.2505,"kda_pond":3.2777,"rank_overall":146,"rank_role":28,"bonus":1,"champion":false}
+{"season":"2059-B","team_id":"stallions","matches":14,"points":114,"assists":184,"defeats":141,"kda_avg":6.1107,"kda_pond":5.5458,"rank_overall":32,"rank_role":8,"bonus":0,"champion":false}

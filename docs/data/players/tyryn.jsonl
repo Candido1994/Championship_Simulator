@@ -57,3 +57,4 @@
 {"season":"2057-B","team_id":"hawks","matches":24,"points":278,"assists":232,"defeats":256,"kda_avg":2.7836,"kda_pond":3.2521,"rank_overall":138,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2058-A","team_id":"hawks","matches":21,"points":269,"assists":145,"defeats":253,"kda_avg":2.2055,"kda_pond":2.8709,"rank_overall":158,"rank_role":31,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"tigers","matches":14,"points":177,"assists":175,"defeats":140,"kda_avg":7.6781,"kda_pond":6.4438,"rank_overall":14,"rank_role":4,"bonus":0,"champion":false}
+{"season":"2059-B","team_id":"tigers","matches":16,"points":168,"assists":185,"defeats":142,"kda_avg":4.3462,"kda_pond":4.478,"rank_overall":77,"rank_role":17,"bonus":1,"champion":false}

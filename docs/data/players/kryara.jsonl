@@ -59,3 +59,4 @@
 {"season":"2058-A","team_id":"gorillas","matches":14,"points":157,"assists":133,"defeats":119,"kda_avg":6.2545,"kda_pond":5.502,"rank_overall":26,"rank_role":4,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"gorillas","matches":14,"points":199,"assists":165,"defeats":140,"kda_avg":3.8158,"kda_pond":4.0797,"rank_overall":78,"rank_role":15,"bonus":1,"champion":false}
 {"season":"2059-A","team_id":"gorillas","matches":20,"points":257,"assists":207,"defeats":163,"kda_avg":6.3302,"kda_pond":5.9914,"rank_overall":20,"rank_role":4,"bonus":1,"champion":false}
+{"season":"2059-B","team_id":"gorillas","matches":14,"points":151,"assists":167,"defeats":129,"kda_avg":3.5035,"kda_pond":4.0249,"rank_overall":109,"rank_role":22,"bonus":2,"champion":false}

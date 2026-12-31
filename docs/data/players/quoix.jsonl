@@ -65,3 +65,4 @@
 {"season":"2058-A","team_id":"hyenas","matches":23,"points":361,"assists":334,"defeats":209,"kda_avg":6.448,"kda_pond":6.5156,"rank_overall":9,"rank_role":2,"bonus":4,"champion":true}
 {"season":"2058-B","team_id":"hyenas","matches":14,"points":226,"assists":230,"defeats":93,"kda_avg":8.4885,"kda_pond":6.8054,"rank_overall":12,"rank_role":2,"bonus":5,"champion":false}
 {"season":"2059-A","team_id":"hyenas","matches":14,"points":250,"assists":221,"defeats":97,"kda_avg":11.0057,"kda_pond":8.3849,"rank_overall":3,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2059-B","team_id":"hyenas","matches":14,"points":235,"assists":222,"defeats":107,"kda_avg":7.789,"kda_pond":6.5248,"rank_overall":14,"rank_role":3,"bonus":5,"champion":false}

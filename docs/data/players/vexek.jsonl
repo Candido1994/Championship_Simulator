@@ -65,3 +65,4 @@
 {"season":"2058-A","team_id":"vipers","matches":14,"points":231,"assists":200,"defeats":106,"kda_avg":7.1024,"kda_pond":5.9966,"rank_overall":18,"rank_role":6,"bonus":5,"champion":false}
 {"season":"2058-B","team_id":"vipers","matches":14,"points":232,"assists":176,"defeats":77,"kda_avg":13.8296,"kda_pond":9.9211,"rank_overall":1,"rank_role":1,"bonus":5,"champion":false}
 {"season":"2059-A","team_id":"foxes","matches":14,"points":194,"assists":217,"defeats":105,"kda_avg":8.6799,"kda_pond":7.0282,"rank_overall":10,"rank_role":3,"bonus":5,"champion":false}
+{"season":"2059-B","team_id":"foxes","matches":16,"points":286,"assists":253,"defeats":113,"kda_avg":7.3688,"kda_pond":6.285,"rank_overall":20,"rank_role":5,"bonus":5,"champion":false}
