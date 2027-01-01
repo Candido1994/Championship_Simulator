@@ -60,3 +60,4 @@
 {"season":"2058-A","team_id":"vipers","matches":14,"points":128,"assists":166,"defeats":164,"kda_avg":2.3879,"kda_pond":3.2465,"rank_overall":147,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"piranhas","matches":17,"points":152,"assists":166,"defeats":209,"kda_avg":2.3582,"kda_pond":3.1859,"rank_overall":150,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"piranhas","matches":19,"points":247,"assists":179,"defeats":179,"kda_avg":5.4876,"kda_pond":5.3805,"rank_overall":37,"rank_role":5,"bonus":0,"champion":false}
+{"season":"2060-A","team_id":"piranhas","matches":17,"points":172,"assists":177,"defeats":164,"kda_avg":2.8578,"kda_pond":3.446,"rank_overall":130,"rank_role":24,"bonus":1,"champion":false}

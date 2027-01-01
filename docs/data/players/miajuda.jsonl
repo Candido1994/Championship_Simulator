@@ -56,3 +56,4 @@
 {"season":"2058-A","team_id":"cobras","matches":16,"points":180,"assists":112,"defeats":188,"kda_avg":2.0653,"kda_pond":2.9453,"rank_overall":156,"rank_role":32,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"hyenas","matches":14,"points":123,"assists":170,"defeats":156,"kda_avg":5.181,"kda_pond":4.9872,"rank_overall":51,"rank_role":6,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"hyenas","matches":14,"points":148,"assists":149,"defeats":160,"kda_avg":3.1932,"kda_pond":3.8439,"rank_overall":116,"rank_role":18,"bonus":0,"champion":false}
+{"season":"2060-A","team_id":"hyenas","matches":14,"points":163,"assists":145,"defeats":164,"kda_avg":4.3165,"kda_pond":4.3773,"rank_overall":67,"rank_role":13,"bonus":0,"champion":false}

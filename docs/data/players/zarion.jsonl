@@ -57,3 +57,4 @@
 {"season":"2058-A","team_id":"piranhas","matches":16,"points":159,"assists":174,"defeats":173,"kda_avg":2.5571,"kda_pond":3.3187,"rank_overall":144,"rank_role":28,"bonus":0,"champion":false}
 {"season":"2058-B","team_id":"piranhas","matches":16,"points":179,"assists":124,"defeats":206,"kda_avg":2.1609,"kda_pond":3.0105,"rank_overall":151,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"rhinos","matches":26,"points":278,"assists":305,"defeats":272,"kda_avg":3.0069,"kda_pond":3.3608,"rank_overall":148,"rank_role":27,"bonus":0,"champion":true}
+{"season":"2060-A","team_id":"rhinos","matches":20,"points":258,"assists":224,"defeats":203,"kda_avg":3.9971,"kda_pond":4.1015,"rank_overall":86,"rank_role":17,"bonus":0,"champion":false}

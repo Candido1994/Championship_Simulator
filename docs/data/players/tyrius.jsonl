@@ -65,3 +65,4 @@
 {"season":"2058-A","team_id":"leopards","matches":14,"points":173,"assists":138,"defeats":169,"kda_avg":2.0557,"kda_pond":3.0527,"rank_overall":153,"rank_role":31,"bonus":1,"champion":false}
 {"season":"2059-A","team_id":"buffalos","matches":19,"points":182,"assists":184,"defeats":211,"kda_avg":4.4713,"kda_pond":4.3956,"rank_overall":78,"rank_role":13,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"buffalos","matches":16,"points":150,"assists":209,"defeats":184,"kda_avg":2.3954,"kda_pond":3.2686,"rank_overall":151,"rank_role":28,"bonus":0,"champion":false}
+{"season":"2060-A","team_id":"buffalos","matches":19,"points":208,"assists":195,"defeats":162,"kda_avg":5.0593,"kda_pond":4.7972,"rank_overall":48,"rank_role":9,"bonus":0,"champion":false}

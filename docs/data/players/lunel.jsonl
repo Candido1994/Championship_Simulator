@@ -65,3 +65,4 @@
 {"season":"2058-B","team_id":"rhinos","matches":17,"points":240,"assists":285,"defeats":138,"kda_avg":7.2937,"kda_pond":6.3072,"rank_overall":17,"rank_role":5,"bonus":4,"champion":false}
 {"season":"2059-A","team_id":"rhinos","matches":17,"points":243,"assists":272,"defeats":122,"kda_avg":8.2523,"kda_pond":7.1889,"rank_overall":8,"rank_role":3,"bonus":5,"champion":false}
 {"season":"2059-B","team_id":"rhinos","matches":26,"points":392,"assists":403,"defeats":174,"kda_avg":9.8453,"kda_pond":8.4867,"rank_overall":4,"rank_role":2,"bonus":5,"champion":true}
+{"season":"2060-A","team_id":"rhinos","matches":20,"points":332,"assists":290,"defeats":136,"kda_avg":8.2841,"kda_pond":7.209,"rank_overall":7,"rank_role":3,"bonus":5,"champion":false}
