@@ -66,3 +66,4 @@
 {"season":"2059-A","team_id":"bears","matches":14,"points":203,"assists":225,"defeats":102,"kda_avg":7.8825,"kda_pond":6.563,"rank_overall":13,"rank_role":3,"bonus":4,"champion":false}
 {"season":"2059-B","team_id":"bears","matches":17,"points":292,"assists":254,"defeats":150,"kda_avg":6.6046,"kda_pond":5.8278,"rank_overall":26,"rank_role":5,"bonus":5,"champion":false}
 {"season":"2060-A","team_id":"bears","matches":14,"points":213,"assists":228,"defeats":78,"kda_avg":8.8548,"kda_pond":7.0247,"rank_overall":9,"rank_role":1,"bonus":5,"champion":false}
+{"season":"2060-B","team_id":"bears","matches":19,"points":305,"assists":324,"defeats":189,"kda_avg":5.2442,"kda_pond":4.9397,"rank_overall":45,"rank_role":5,"bonus":5,"champion":false}

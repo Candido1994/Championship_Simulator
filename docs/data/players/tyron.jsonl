@@ -59,3 +59,4 @@
 {"season":"2058-B","team_id":"barracudas","matches":14,"points":131,"assists":134,"defeats":136,"kda_avg":4.3735,"kda_pond":4.405,"rank_overall":58,"rank_role":9,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"barracudas","matches":14,"points":145,"assists":162,"defeats":138,"kda_avg":3.7056,"kda_pond":4.1265,"rank_overall":103,"rank_role":19,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"barracudas","matches":14,"points":151,"assists":119,"defeats":189,"kda_avg":1.6593,"kda_pond":2.9491,"rank_overall":157,"rank_role":32,"bonus":0,"champion":false}
+{"season":"2060-B","team_id":"wolves","matches":22,"points":214,"assists":278,"defeats":291,"kda_avg":2.162,"kda_pond":2.8469,"rank_overall":157,"rank_role":32,"bonus":0,"champion":false}

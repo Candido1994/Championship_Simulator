@@ -60,3 +60,4 @@
 {"season":"2058-B","team_id":"owls","matches":14,"points":132,"assists":136,"defeats":149,"kda_avg":2.4342,"kda_pond":3.2737,"rank_overall":134,"rank_role":25,"bonus":0,"champion":false}
 {"season":"2059-A","team_id":"owls","matches":14,"points":191,"assists":117,"defeats":187,"kda_avg":1.9858,"kda_pond":3.1233,"rank_overall":153,"rank_role":30,"bonus":0,"champion":false}
 {"season":"2060-A","team_id":"jaguars","matches":14,"points":123,"assists":114,"defeats":146,"kda_avg":2.1883,"kda_pond":3.1359,"rank_overall":147,"rank_role":29,"bonus":0,"champion":false}
+{"season":"2060-B","team_id":"jaguars","matches":14,"points":169,"assists":145,"defeats":110,"kda_avg":5.0933,"kda_pond":4.8731,"rank_overall":50,"rank_role":14,"bonus":0,"champion":false}

@@ -60,3 +60,4 @@
 {"season":"2058-B","team_id":"barracudas","matches":14,"points":140,"assists":183,"defeats":190,"kda_avg":1.8001,"kda_pond":2.9039,"rank_overall":154,"rank_role":30,"bonus":2,"champion":false}
 {"season":"2059-B","team_id":"leopards","matches":14,"points":173,"assists":179,"defeats":153,"kda_avg":4.8302,"kda_pond":4.7988,"rank_overall":62,"rank_role":12,"bonus":1,"champion":false}
 {"season":"2060-A","team_id":"leopards","matches":14,"points":155,"assists":186,"defeats":141,"kda_avg":6.1298,"kda_pond":5.4351,"rank_overall":25,"rank_role":8,"bonus":1,"champion":false}
+{"season":"2060-B","team_id":"leopards","matches":14,"points":167,"assists":193,"defeats":114,"kda_avg":7.951,"kda_pond":6.5401,"rank_overall":10,"rank_role":3,"bonus":1,"champion":false}

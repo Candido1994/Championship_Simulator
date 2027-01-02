@@ -58,3 +58,4 @@
 {"season":"2059-A","team_id":"wolves","matches":14,"points":135,"assists":132,"defeats":128,"kda_avg":5.6853,"kda_pond":5.2813,"rank_overall":40,"rank_role":10,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"wolves","matches":14,"points":165,"assists":135,"defeats":155,"kda_avg":5.0915,"kda_pond":4.9512,"rank_overall":53,"rank_role":12,"bonus":0,"champion":false}
 {"season":"2060-A","team_id":"wolves","matches":24,"points":283,"assists":277,"defeats":270,"kda_avg":3.2859,"kda_pond":3.725,"rank_overall":109,"rank_role":23,"bonus":0,"champion":false}
+{"season":"2060-B","team_id":"wolves","matches":22,"points":228,"assists":189,"defeats":260,"kda_avg":2.285,"kda_pond":2.8107,"rank_overall":158,"rank_role":32,"bonus":0,"champion":false}

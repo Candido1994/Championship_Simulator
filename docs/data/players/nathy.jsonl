@@ -60,3 +60,4 @@
 {"season":"2059-A","team_id":"ravens","matches":17,"points":170,"assists":169,"defeats":166,"kda_avg":4.0884,"kda_pond":4.3342,"rank_overall":82,"rank_role":18,"bonus":0,"champion":false}
 {"season":"2059-B","team_id":"ravens","matches":14,"points":105,"assists":132,"defeats":143,"kda_avg":3.5222,"kda_pond":4.0358,"rank_overall":108,"rank_role":20,"bonus":0,"champion":false}
 {"season":"2060-A","team_id":"ravens","matches":21,"points":202,"assists":226,"defeats":206,"kda_avg":3.6162,"kda_pond":3.8636,"rank_overall":104,"rank_role":20,"bonus":0,"champion":false}
+{"season":"2060-B","team_id":"ravens","matches":17,"points":225,"assists":134,"defeats":173,"kda_avg":5.0375,"kda_pond":4.7927,"rank_overall":54,"rank_role":13,"bonus":0,"champion":false}
